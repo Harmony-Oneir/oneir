@@ -603,6 +603,71 @@ group("window_manager") {
   ]
 }
 
+
+
+# ArkUI (ace_engine) для динамического ArkTS: реализация, NAPI, компоненты.
+# Без статического ArkTS 1.2 (arkts_frontend/arkoala), Cangjie и инструментов.
+group("ace_engine") {
+  deps = [
+    "//foundation/arkui/ace_engine/build:libace_compatible",
+    "//foundation/arkui/ace_engine/build:libace_compatible_components",
+    "//foundation/arkui/ace_engine/build:libace_engine_pa_ark",
+    "//foundation/arkui/ace_engine/interfaces/inner_api/ace:ace_forward_compatibility",
+    "//foundation/arkui/ace_engine/interfaces/inner_api/ace:ace_uicontent",
+    "//foundation/arkui/ace_engine/interfaces/inner_api:innerkits_target",
+    "//foundation/arkui/ace_engine/interfaces/napi/kits:napi_group",
+    "//foundation/arkui/ace_engine/advanced_ui_component:advanced_ui_component",
+    "//foundation/arkui/ace_engine/component_ext:component_ext",
+    "//foundation/arkui/ace_engine/frameworks/base/network:ace_network",
+    # модули компонентов (component_modules из adapter/ohos/build/BUILD.gn)
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_button",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_badge",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_containerreader",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_dynamiclayout",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_counter",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_datapanel",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_gauge",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_hyperlink",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_textclock",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_textfield",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_checkbox",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_panel",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_patternlock",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_qrcode",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_rating",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_waterflow",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_lazywaterflowlayout",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_linearsplit",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_sidebar",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_marquee",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_progress",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_texttimer",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_navigator",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_sheet",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_stepper",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_radio",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_slider",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_timepicker",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_calendarpicker",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_indexer",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_loadingprogress",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_symbol",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_span",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_richeditor",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_menu",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_lazycolumnlayout",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_tabswiper",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_toggle",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_dialog",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_imageanimator",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_datepicker",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_textpicker",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_select",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_bubble",
+    "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_folderstack",
+  ]
+}
+
 group("all") {
   deps = [
     ":atm",
