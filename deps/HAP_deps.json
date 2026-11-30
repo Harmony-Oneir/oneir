@@ -555,8 +555,14 @@
     },{
     "name": "window_manager",
     "values": [
-        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/utils/libwmutil_base_module_info.json"},
-        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/utils/libwmutil_module_info.json"},
+        {
+            "type": "module_info",
+            "src": "out/oneir/obj/foundation/window/window_manager/utils/libwmutil_base_module_info.json"
+        },
+        {
+            "type": "module_info",
+            "src": "out/oneir/obj/foundation/window/window_manager/utils/libwmutil_module_info.json"
+        },
         {
             "type": "module_info",
             "src": "out/oneir/obj/foundation/window/window_manager/resources/media/window_place_holder_image_module_info.json"
@@ -597,7 +603,10 @@
             "type": "module_info",
             "src": "out/oneir/obj/foundation/window/window_manager/window_scene/session_manager/scene_session_manager_module_info.json"
         },
-        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/window_scene/session_manager/session_manager_lite_module_info.json"},
+        {
+            "type": "module_info",
+            "src": "out/oneir/obj/foundation/window/window_manager/window_scene/session_manager/session_manager_lite_module_info.json"
+        },
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/window_scene/session_manager/session_manager_module_info.json"},
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/window_scene/screen_session_manager_client/screen_session_manager_client_module_info.json"},
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/window_scene/interfaces/innerkits/libwsutils_module_info.json"},
@@ -745,9 +754,18 @@
             "type": "module_info",
             "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/floating_ball_napi/floatingball_kit_module_info.json"
         },
-        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/floating_ball_napi/floatingball_napi_module_info.json" },
-        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/picture_in_picture_napi/pipwindow_kit_module_info.json"},
-        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/picture_in_picture_napi/pipwindow_napi_module_info.json"},
+        {
+            "type": "module_info",
+            "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/floating_ball_napi/floatingball_napi_module_info.json"
+        },
+        {
+            "type": "module_info",
+            "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/picture_in_picture_napi/pipwindow_kit_module_info.json"
+        },
+        {
+            "type": "module_info",
+            "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/picture_in_picture_napi/pipwindow_napi_module_info.json"
+        },
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/picture_in_picture_napi/inner/pip_napi_module_info.json" },
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/embeddable_window_stage/embeddablewindowstage_kit_module_info.json"},
         {"type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/window_extension_context/windowextensioncontext_napi_module_info.json"},
@@ -758,5 +776,11 @@
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/wm/libpip_web_module_info.json"},
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/display_runtime/display_napi_module_info.json"}
     ]
-}
+    },{
+        "name": "window_manager_tests",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/oneir/tests/graphics/wm_probe_module_info.json"}
+
+        ]
+    }
 ]
