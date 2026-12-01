@@ -782,5 +782,1058 @@
             {"type": "module_info", "src": "out/oneir/obj/oneir/tests/graphics/wm_probe_module_info.json"}
 
         ]
+    },{
+        "name": "ace_engine",
+        "values": [
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/chip_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/dialog_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/segmentbuttonv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/treeviewv2/interfaces/treeviewv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/composetitlebarv2/interfaces/composetitlebarv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/imageGeneratorDialog/interfaces/imageGeneratorDialog_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/subheaderv2/interfaces/subheaderv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/arcbutton/interfaces/arcbutton_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/editabletitlebarv2/interfaces/editabletitlebarv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/swiperefresher/interfaces/swiperefresher_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/subheader/interfaces/subheader_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/popupv2/interfaces/popupv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/splitlayout/interfaces/splitlayout_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/selecttitlebar/interfaces/selecttitlebar_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/arcslider/interfaces/arcslider_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/formmenu/interfaces/formmenu_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/treeview/interfaces/treeview_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/dialogv2/interfaces/dialogv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/downloadfilebutton/interfaces/downloadfilebutton_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/exceptionprompt/interfaces/exceptionprompt_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/chipgroupv2/chipgroupv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/editabletitlebar/interfaces/editabletitlebar_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/tabtitlebar/interfaces/tabtitlebar_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/segmentbutton/interfaces/segmentbutton_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/swiperefresherv2/interfaces/swiperefresherv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/toolbarv2/interfaces/toolbarv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/navpushpathhelper/navpushpathhelper_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/exceptionpromptv2/interfaces/exceptionpromptv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/counter/interfaces/counter_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/chipv2/chipv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/datepickercomponent/interfaces/datepickercomponent_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/chipgroup/interfaces/chipgroup_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/multinavigation/interfaces/multinavigation_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/toolbar/interfaces/toolbar_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/gridobjectsortcomponent/interfaces/gridobjectsortcomponent_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/filter/interfaces/filter_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/progressbuttonv2/interfaces/progressbuttonv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/composetitlebar/interfaces/composetitlebar_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/popup/interfaces/popup_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/composelistitem/interfaces/composelistitem_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/selectionmenu/interfaces/selectionmenu_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/foldsplitcontainer/interfaces/foldsplitcontainer_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/counterv2/counterv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/composelistitemv2/interfaces/composelistitemv2_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/advanced_ui_component/progressbutton/interfaces/progressbutton_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_badge_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_bubble_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_button_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_calendarpicker_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_checkbox_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_containerreader_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_counter_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_datapanel_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_datepicker_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_dialog_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_dynamiclayout_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_folderstack_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_gauge_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_hyperlink_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_imageanimator_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_indexer_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_lazycolumnlayout_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_lazywaterflowlayout_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_linearsplit_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_loadingprogress_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_marquee_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_menu_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_navigator_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_panel_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_patternlock_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_progress_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_qrcode_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_radio_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_rating_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_richeditor_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_select_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_sheet_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_sidebar_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_slider_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_span_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_stepper_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_symbol_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_tabswiper_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_textclock_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_textfield_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_textpicker_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_texttimer_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_timepicker_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_toggle_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/build/arkui_waterflow_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/services/etc/ace_engine_param_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/component_ext/movingphoto/movingphotoview_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/component_ext/arc_list/arclist_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/component_ext/arc_scroll_bar/arcscrollbar_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/component_ext/arc_swiper/arcswiper_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/component_ext/arc_alphabet_indexer/arcalphabetindexer_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_theme_control_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/shape_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/statemanagement_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/uicontext_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/windowsizelayoutbreakpoint_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/withenv_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_node/x_node_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/engine/jsi/copy_arkComponent_abc_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/engine/jsi/copy_jsEnumStyle_abc_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/engine/jsi/copy_stateMgmt_abc_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_layoutalgorithm/layoutalgorithm_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_theme/theme_manager/ark_theme_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkbadge_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkbutton_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkcounter_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkdatapanel_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkdatepicker_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkgauge_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkimageanimator_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkimagespan_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkindicatorcomponent_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkloadingprogress_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arknavigator_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkpanel_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkpatternlock_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkprogress_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkqrcode_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkselect_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arkswiper_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arksymbolspan_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arktabcontent_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arktabs_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arktextarea_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arktextclock_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arktextinput_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arktextpicker_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arktexttimer_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_direct_component/arktoggle_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/alphabetindexer_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/calendarpicker_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/checkbox_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/checkboxgroup_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/columnsplit_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/containerreader_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/dynamiclayout_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/flowitem_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/folderstack_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/hyperlink_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/lazycolumnlayout_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/lazydynamiclayout_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/lazywaterflowlayout_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/marquee_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/menu_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/menuitem_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/menuitemgroup_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/radio_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/rating_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/richeditor_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/rowsplit_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/search_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/selectioncontainer_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/sidebarcontainer_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/slider_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/stepper_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/stepperitem_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/symbolglyph_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/timepicker_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_component/components/waterflow_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_prefetcher/prefetcher_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_modifier/modifier_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/ark_lazylayoutalgorithm/lazylayoutalgorithm_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/base/network/ace_network_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/core/components_ng/pattern/smart_layout/engine/smartlayout_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/frameworks/core/components_ng/pattern/container_modal/static/source/window_titlebar_component_abc_etc_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/build/libace_compatible_components_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/build/libace_compatible_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/build/libace_engine_pa_ark_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/inner_api/form_render/ace_form_render_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/inner_api/ui_session/ui_session_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/inner_api/ui_service_manager/ui_service_mgr_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/inner_api/ui_service_manager/uiservice_manager_interface_set_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/atomicservicebar_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/colorsampler_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/componentsnapshot_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/componentutils_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/configuration_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/containerutils_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/device_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/displaysync_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/dragcontroller_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/focuscontroller_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/font_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/grid_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/inspector_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/luminancesampler_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/measure_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/mediaquery_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/observer_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/overlay_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/performancemonitor_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/prompt_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/promptaction_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/router_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/smartgesturecontroller_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/textmenucontroller_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/uimaterial_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/dialog/dialog_napi_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/intelligence/image_generation/imagegeneration_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/drawabledescriptor/drawabledescriptor_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/plugincomponent/plugincomponent_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/inner/napi_ability_common/napi_ability_common_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/ability/ability_runtime/interfaces/inner_api/napi_base_context/napi_base_context_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/graphic/graphic_2d/frameworks/text/interface/mlb/napi/text_napi_impl_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/graphic/graphic_2d/interfaces/kits/napi/graphic/drawing/drawing_napi_impl_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/barrierfree/accessibility/interfaces/innerkits/asacfwk/accessibilityclient_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/third_party/e2fsprogs/libext2_uuid_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/base/hiviewdfx/hiview/plugins/performance/perfmonitor/libperfmonitor_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/video_processing_engine/framework/videoprocessingengine_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/third_party/opencl-headers/libcl_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/media_foundation/src/media_foundation_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/player_framework/frameworks/native/audio_haptic/audio_haptic_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/base/sensors/miscdevice/frameworks/native/vibrator/vibrator_interface_native_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/base/sensors/miscdevice/frameworks/native/vibrator/libvibrator_native_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/base/sensors/miscdevice/utils/common/libmiscdevice_utils_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/player_framework/frameworks/native/soundpool/soundpool_client_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/audio_framework/frameworks/native/audiorenderer/audio_renderer_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/audio_framework/services/audio_service/audio_stream_client_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/av_codec/interfaces/inner_api/native/av_codec_client_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/av_codec/services/utils/av_codec_service_utils_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/drivers/interface/codec/v4_0/libcodec_proxy_4.0_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/av_codec/services/media_engine/modules/av_codec_media_engine_modules_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/av_codec/services/dfx/av_codec_service_dfx_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/audio_framework/frameworks/native/audiocapturer/audio_capturer_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/player_framework/services/utils/media_service_utils_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/player_framework/interfaces/inner_api/native/media_client_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/drm_framework/frameworks/native/drm_framework_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/media_library/frameworks/innerkitsimpl/media_library_manager/media_library_manager_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/media_library/common/media_ipc_common/media_ipc_common_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/media_library/common/media_library_common_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/media_library/frameworks/innerkitsimpl/media_library_helper/media_library_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/multimedia/image_effect/frameworks/native/image_effect_impl_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/distributeddatamgr/relational_store/interfaces/inner_api/rdb_data_share_adapter/rdb_data_share_adapter_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/filemanagement/app_file_service/interfaces/innerkits/native/sandbox_helper_native_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/ability/form_fwk/fmskit_provider_client_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/ability/form_fwk/form_manager_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/ability/form_fwk/form_common_info_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/ability/form_fwk/fmskit_native_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/native/ability/native/data_ability_helper_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/distributeddatamgr/relational_store/interfaces/inner_api/rdb_data_ability_adapter/rdb_data_ability_adapter_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/ability/ability_runtime/interfaces/inner_api/auto_fill_manager/auto_fill_manager_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/distributeddatamgr/udmf/interfaces/jskits/udmf_data_napi_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/distributeddatamgr/pasteboard/framework/innerkits/pasteboard_data_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/distributeddatamgr/udmf/interfaces/innerkits/udmf_core_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/distributeddatamgr/pasteboard/framework/innerkits/pasteboard_client_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/distributeddatamgr/pasteboard/framework/framework/pasteboard_framework_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/ability/ability_base/ability_base_want_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/distributeddatamgr/udmf/interfaces/ndk/libudmf_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/graphic/graphic_3d/3d_widget_adapter/lib3dWidgetAdapter_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/base/request/request/frameworks/native/cache_download/preload_native_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/base/request/request/frameworks/native/cache_download/preload_native_rust_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/communication/netstack/interfaces/innerkits/http_client/http_client_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/developtools/profiler/device/plugins/network_profiler/client/libnetwork_profiler_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/communication/netstack/interfaces/innerkits/http_interceptor/http_interceptor_http_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/foundation/communication/netstack/utils/stack_utils_common_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/base/request/request/frameworks/js/napi/preload_napi/preload_napi_module_info.json"
+            },
+            {
+                "type": "module_info",
+                "src": "out/oneir/obj/base/inputmethod/imf/interfaces/kits/js/extra_config_napi_module_info.json"
+            }
+        ]
     }
+
 ]
