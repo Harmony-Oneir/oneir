@@ -668,6 +668,21 @@ group("ace_engine") {
   ]
 }
 
+group("ace_unittest_base") {
+  testonly = true
+  deps = [ "//foundation/arkui/ace_engine/test/unittest/base:base_unittest" ]
+}
+
+
+# stub.an — машинный код asm-интерпретатора ARK (обработчики байткодов, вход в интерпретатор,
+# быстрые пути встроенных функций), генерируется ark_stub_compiler под целевую архитектуру.
+# Без него ARK не может исполнить ни одного ArkTS/JS-кода: вызов AsmInterpreterEntry идёт по адресу 0.
+group("ark_stub") {
+  deps = [ "//arkcompiler/ets_runtime/ecmascript/compiler:stub.an" ]
+}
+
+
+
 group("all") {
   deps = [
     ":atm",
