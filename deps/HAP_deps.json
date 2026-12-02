@@ -1853,6 +1853,9 @@
             {"type": "module_info", "src": "out/oneir/obj/base/global/resource_management/frameworks/resmgr/ohresmgr_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/global/resource_management/interfaces/js/innerkits/core/resmgr_napi_core_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/global/resource_management/interfaces/js/kits/resourcemanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/native/ace_ndk_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/graphic/graphic_2d/rosen/modules/2d_graphics/drawing_ndk/native_drawing_ndk_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/frameworks/kits/js/common/pixelmap_ndk/pixelmap_ndk_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/global/resource_management/interfaces/js/kits/sendableresourcemanager_module_info.json"}
         ]
     }
