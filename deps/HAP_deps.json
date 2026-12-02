@@ -1834,6 +1834,17 @@
                 "src": "out/oneir/obj/base/inputmethod/imf/interfaces/kits/js/extra_config_napi_module_info.json"
             }
         ]
+    },{
+        "name": "ace_engine_tests",
+        "values": [
+            {"type": "file", "src": "out/oneir/tests/unittest/ace_engine/Animation-Animatable/geometry_test", "dst": "system/bin/tests/ace/geometry_test", "mode": "0755"},
+            {"type": "file", "src": "out/oneir/tests/unittest/ace_engine/CommonEvent-Input/util_test", "dst": "system/bin/tests/ace/util_test", "mode": "0755"}
+        ]
+    },{
+        "name": "ark_stub",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/arkcompiler/ets_runtime/ecmascript/compiler/stub.an_module_info.json"}
+        ]
     }
 
 ]
