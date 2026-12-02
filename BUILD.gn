@@ -682,6 +682,15 @@ group("ark_stub") {
 }
 
 
+group("time_service") {
+  deps = [
+    "//base/time/time_service/services:time_system_ability",
+    "//base/time/time_service/services/etc:time.para",
+    "//base/time/time_service/services/etc:time.para.dac",
+  ]
+}
+
+
 
 group("all") {
   deps = [
