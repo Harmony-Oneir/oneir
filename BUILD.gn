@@ -692,7 +692,16 @@ group("time_service") {
   ]
 }
 
-
+group("resource_management") {
+  deps = [
+    "//base/global/resource_management/frameworks/resmgr:global_resmgr",
+    "//base/global/resource_management/frameworks/resmgr:librawfile",
+    "//base/global/resource_management/frameworks/resmgr:ohresmgr",
+    "//base/global/resource_management/interfaces/js/innerkits/core:resmgr_napi_core",
+    "//base/global/resource_management/interfaces/js/kits:resourcemanager",
+    "//base/global/resource_management/interfaces/js/kits:sendableresourcemanager",
+  ]
+}
 
 group("all") {
   deps = [
