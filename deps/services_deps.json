@@ -1,0 +1,15 @@
+[
+    {
+        "name": "time_service",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/base/time/time_service/services/time_system_ability_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/time/time_service/interfaces/inner_api/time_client_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/time/time_service/services/etc/time.para_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/time/time_service/services/etc/time.para.dac_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/account/os_account/frameworks/authorization/authorization_innerkits_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/device_standby/interfaces/innerkits/standby_innerkits_module_info.json"},
+            {"type": "file", "src": "base/time/time_service/services/etc/init/timeservice.cfg", "dst": "system/etc/init/timeservice.cfg", "mode": "0644"},
+            {"type": "file", "src": "out/oneir/obj/base/time/time_service/services/profile/profiles/3702.json", "dst": "system/profile/time_service.json", "mode": "0644"}
+        ]
+    }
+]
