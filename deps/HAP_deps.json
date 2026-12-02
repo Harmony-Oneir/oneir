@@ -1845,6 +1845,16 @@
         "values": [
             {"type": "module_info", "src": "out/oneir/obj/arkcompiler/ets_runtime/ecmascript/compiler/stub.an_module_info.json"}
         ]
+    },{
+        "name": "resource_management",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/base/global/resource_management/frameworks/resmgr/global_resmgr_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/global/resource_management/frameworks/resmgr/librawfile_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/global/resource_management/frameworks/resmgr/ohresmgr_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/global/resource_management/interfaces/js/innerkits/core/resmgr_napi_core_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/global/resource_management/interfaces/js/kits/resourcemanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/global/resource_management/interfaces/js/kits/sendableresourcemanager_module_info.json"}
+        ]
     }
 
 ]
