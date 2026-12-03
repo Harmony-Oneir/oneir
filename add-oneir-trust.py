@@ -66,7 +66,9 @@ entry = {**tmpl,
          "profile-signing-certificate": prf_subj,
          "profile-debug-signing-certificate": prf_subj,
          "issuer-ca": app_issuer,
-         "max-certs-path": tmpl.get("max-certs-path", 3)}
+         "root-ca": root_subj,
+         "max-certs-path": 3,
+         "critialcal-cert-extension": ["keyusage"]}
 lst.append(entry)
 json.dump(src, open(src_json, "w"), indent=4, ensure_ascii=False)
 open(src_json, "a").write("\n")
