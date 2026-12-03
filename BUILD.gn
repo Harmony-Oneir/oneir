@@ -703,6 +703,10 @@ group("resource_management") {
   ]
 }
 
+group("preinstall") {
+  deps = [ "//oneir/preinstall-config:preinstall-config" ]
+}
+
 group("all") {
   deps = [
     ":atm",
