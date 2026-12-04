@@ -1,0 +1,8 @@
+[
+    {
+        "name": "arkui-animator",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/animator_module_info.json"}
+        ]
+    }
+]
