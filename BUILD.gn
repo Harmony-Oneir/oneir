@@ -704,7 +704,11 @@ group("resource_management") {
 }
 
 group("preinstall") {
-  deps = [ "//oneir/preinstall-config:preinstall-config" ]
+  deps = [
+    "//oneir/preinstall-config:preinstall-config",
+    "//base/security/appverify/interfaces/innerkits/appverify/config:trusted_root_ca",
+    "//base/security/appverify/interfaces/innerkits/appverify/config:trusted_apps_sources",
+  ]
 }
 
 group("all") {
