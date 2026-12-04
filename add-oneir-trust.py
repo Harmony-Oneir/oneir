@@ -15,7 +15,8 @@ import json, os, re, shutil, subprocess, sys
 if len(sys.argv) != 3:
     sys.exit(__doc__)
 tree, keys = sys.argv[1], os.path.expanduser(sys.argv[2])
-cfg = os.path.join(tree, "base/security/appverify/interfaces/innerkits/appverify/config")
+cfg = os.path.join(tree, "base/security/appverify/interfaces/innerkits/appverify/config",
+                   os.environ.get("CFG_SUBDIR", "OpenHarmony"))
 root_json = os.path.join(cfg, "trusted_root_ca.json")
 src_json = os.path.join(cfg, "trusted_apps_sources.json")
 
