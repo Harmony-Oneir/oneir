@@ -1862,10 +1862,10 @@
         "name": "preinstall-config",
         "values": [
             {"type": "module_info", "src": "out/oneir/obj/oneir/preinstall-config/install_list_config_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/gen/oneir/preinstall-config/install_list_capability_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/gen/oneir/preinstall-config/install_list_permissions_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/gen/oneir/preinstall-config/uninstall_list_config_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/gen/oneir/preinstall-config/sceneboard_hap_module_info.json"}
+            {"type": "module_info", "src": "out/oneir/obj/oneir/preinstall-config/install_list_capability_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/oneir/preinstall-config/install_list_permissions_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/oneir/preinstall-config/uninstall_list_config_module_info.json"}
+          
         ]
     },{
         "name": "appverify-trust",
