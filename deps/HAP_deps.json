@@ -1858,6 +1858,21 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/frameworks/kits/js/common/pixelmap_ndk/pixelmap_ndk_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/global/resource_management/interfaces/js/kits/sendableresourcemanager_module_info.json"}
         ]
+    },{
+        "name": "preinstall-config",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/oneir/preinstall-config/install_list_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/gen/oneir/preinstall-config/install_list_capability_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/gen/oneir/preinstall-config/install_list_permissions_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/gen/oneir/preinstall-config/uninstall_list_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/gen/oneir/preinstall-config/sceneboard_hap_module_info.json"}
+        ]
+    },{
+        "name": "appverify-trust",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/base/security/appverify/interfaces/innerkits/appverify/config/trusted_root_ca_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/appverify/interfaces/innerkits/appverify/config/trusted_apps_sources_module_info.json"}
+        ]
     }
 
 ]
