@@ -704,11 +704,16 @@ group("resource_management") {
 }
 
 group("preinstall") {
-  deps = [
-    "//oneir/preinstall-config:preinstall-config",
-    "//base/security/appverify/interfaces/innerkits/appverify/config:trusted_root_ca",
-    "//base/security/appverify/interfaces/innerkits/appverify/config:trusted_apps_sources",
+  deps = [ 
+     "//oneir/preinstall-config:preinstall-config",
+     "//base/security/appverify/interfaces/innerkits/appverify/config:trusted_root_ca",
+     "//base/security/appverify/interfaces/innerkits/appverify/config:trusted_apps_sources",
   ]
+}
+
+
+group("arkui_napi_animations") {
+  deps = [ "//foundation/arkui/ace_engine/interfaces/napi/kits:animator" ]
 }
 
 group("all") {
