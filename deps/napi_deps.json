@@ -4,5 +4,23 @@
         "values": [
             {"type": "module_info", "src": "out/oneir/obj/foundation/arkui/ace_engine/interfaces/napi/kits/animator_module_info.json"}
         ]
+    },{
+        "name": "ability-napi",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/ability/uiability_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/ability_constant/abilityconstant_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/ability_manager/abilitymanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/app/ability_stage/abilitystage_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/app/js_app_manager/appmanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/application/application_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/application_context_constant/contextconstant_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/configuration_constant/configurationconstant_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/inner/napi_wantagent_common/napi_wantagent_common_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/js_mission_manager/missionmanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/service_extension_ability/serviceextensionability_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/ui_extension_ability/uiextensionability_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/wantConstant/wantconstant_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/wantagent/ability_want_agent/wantagent_napi_module_info.json"}
+        ]
     }
 ]
