@@ -735,6 +735,43 @@ group("ability_napi") {
   ]
 }
 
+group("global_napi") {
+  _i = "//base/global/i18n/frameworks/intl"
+  deps = [
+    "//base/global/resource_management/interfaces/js/kits:resourcemanager",
+    "//base/global/i18n/interfaces/js/kits:i18n",
+    "//base/global/i18n/interfaces/js/kits:intl",
+    "//base/customization/config_policy/interfaces/kits/js:configpolicy",
+    "//base/startup/init/interfaces/kits/jskits:deviceinfo",
+    "//base/startup/init/interfaces/kits/jskits:systemparameter",
+    "//base/startup/init/interfaces/kits/jskits:systemparameterenhance",
+    "//foundation/arkui/ui_appearance/interfaces/kits/napi:uiappearance",
+
+    # конфиги /system/etc|usr/ohos_locale_config
+    "$_i:config_locales_xml",
+    "$_i:config_locales_old_xml",
+    "$_i:i18n_param_config_xml",
+    "$_i:CN_phonenumber_xml",
+    "$_i:GB_phonenumber_xml",
+    "$_i:common_phonenumber_xml",
+    "$_i:zh_datetime_xml",
+    "$_i:en_datetime_xml",
+    "$_i:common_datetime_xml",
+    "$_i:lang_supported_locales",
+    "$_i:zh_Hans_lang_xml",
+    "$_i:zh_Hant_lang_xml",
+    "$_i:zh_Hant_HK_lang_xml",
+    "$_i:bo_lang_xml",
+    "$_i:ug_lang_xml",
+    "$_i:zh_Hans_timezone_xml",
+    "$_i:en_Latn_lang_xml",
+    "$_i:root_timezone_xml",
+    "$_i:timezones_xml",
+    "$_i:region_supported_locales_xml",
+    "$_i:dialect_languages_xml",
+  ]
+}
+
 group("all") {
   deps = [
     ":atm",
