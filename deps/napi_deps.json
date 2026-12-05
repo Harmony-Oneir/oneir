@@ -22,5 +22,18 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/wantConstant/wantconstant_napi_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/wantagent/ability_want_agent/wantagent_napi_module_info.json"}
         ]
+    },{
+        "name": "bundle-napi",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/bundlemanager/bundle_framework/interfaces/kits/js/bundle_manager/bundle_manager_common_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/bundlemanager/bundle_framework/interfaces/kits/js/bundle_manager/bundlemanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/bundlemanager/bundle_framework/interfaces/kits/js/launcher_bundle_manager/launcherbundlemanager_common_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/bundlemanager/bundle_framework/interfaces/kits/js/launcher_bundle_manager/launcherbundlemanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/bundlemanager/bundle_framework/interfaces/kits/js/bundle_monitor/bundlemonitor_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/bundlemanager/bundle_framework/interfaces/kits/js/bundle_resource/bundle_res_common_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/bundlemanager/bundle_framework/interfaces/kits/js/bundle_resource/bundleresourcemanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/bundlemanager/bundle_framework/interfaces/inner_api/bundlemgr_graphics/bundlemgr_graphics_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/bundlemanager/bundle_framework/interfaces/kits/js/bundlemgr/bundle_module_info.json"}
+        ]
     }
 ]
