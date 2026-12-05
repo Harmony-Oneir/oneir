@@ -716,6 +716,25 @@ group("arkui_napi_animations") {
   deps = [ "//foundation/arkui/ace_engine/interfaces/napi/kits:animator" ]
 }
 
+group("ability_napi") {
+  _n = "//foundation/ability/ability_runtime/frameworks/js/napi"
+  deps = [
+    "$_n/ability:uiability",
+    "$_n/service_extension_ability:serviceextensionability",
+    "$_n/app/ability_stage:abilitystage",
+    "$_n/ui_extension_ability:uiextensionability_napi",
+    "$_n/ability_constant:abilityconstant",
+    "$_n/configuration_constant:configurationconstant",
+    "$_n/application_context_constant:contextconstant_napi",
+    "$_n/wantConstant:wantconstant_napi",
+    "$_n/ability_manager:abilitymanager",
+    "$_n/app/js_app_manager:appmanager",
+    "$_n/js_mission_manager:missionmanager",
+    "$_n/application:application_napi",
+    "$_n/wantagent/ability_want_agent:wantagent_napi",
+  ]
+}
+
 group("all") {
   deps = [
     ":atm",
