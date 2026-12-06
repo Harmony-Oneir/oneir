@@ -30,8 +30,7 @@
       "name":"Foundation",
       "values":[
          {"type":"file", "src": "oneir/profile/foundation.json", "dst":"system/profile/foundation.json"},
-         {"type":"file", "src": "oneir/rootfs/system/etc/init/foundation.cfg", "dst":"/system/etc/init/foundation.cfg"},
-         {"type": "file", "src": "foundation/systemabilitymgr/safwk/etc/profile/foundation.cfg", "dst": "/system/etc/init/foundation.cfg"}
+         {"type":"file", "src": "oneir/rootfs/system/etc/init/foundation.cfg", "dst":"/system/etc/init/foundation.cfg"}
       ]
    },
    {
