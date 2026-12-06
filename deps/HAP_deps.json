@@ -1873,6 +1873,11 @@
             {"type": "module_info", "src": "out/oneir/obj/base/security/appverify/interfaces/innerkits/appverify/config/trusted_root_ca_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/security/appverify/interfaces/innerkits/appverify/config/trusted_apps_sources_module_info.json"}
         ]
+    },{
+        "name": "SceneBoard",
+        "values":[
+            {"type": "file", "src": "oneir/hap-builder/out/pc_sceneboard-default-signed.hap", "dst": "/system/app/SceneBoard/SceneBoard.hap", "mode": "0644"}
+        ]
     }
 
 ]
