@@ -30,6 +30,7 @@
       "name":"Foundation",
       "values":[
          {"type":"file", "src": "oneir/profile/foundation.json", "dst":"system/profile/foundation.json"},
+         {"type": "module_info", "src": "out/oneir/obj/base/security/access_token/services/common/json_parse/accesstoken_json_parse_module_info.json"},
          {"type":"file", "src": "oneir/rootfs/system/etc/init/foundation.cfg", "dst":"/system/etc/init/foundation.cfg"}
       ]
    },
