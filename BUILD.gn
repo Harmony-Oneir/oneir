@@ -575,6 +575,8 @@ group("tools_bm_aa") {
   ]
 }
 
+
+
 group("window_manager") {
   deps = [
     "//foundation/window/window_manager/sa_profile:wms_sa_profile",
@@ -603,7 +605,308 @@ group("window_manager") {
   ]
 }
 
+group("ace_unittest_base") {
+  testonly = true
+  deps = [ "//foundation/arkui/ace_engine/test/unittest/base:base_unittest" ]
+}
 
+
+# stub.an — машинный код asm-интерпретатора ARK (обработчики байткодов, вход в интерпретатор,
+# быстрые пути встроенных функций), генерируется ark_stub_compiler под целевую архитектуру.
+# Без него ARK не может исполнить ни одного ArkTS/JS-кода: вызов AsmInterpreterEntry идёт по адресу 0.
+group("ark_stub") {
+  deps = [ "//arkcompiler/ets_runtime/ecmascript/compiler:stub.an" ]
+}
+
+group("time_service") {
+  deps = [
+    "//base/time/time_service/services:time_system_ability",
+    "//base/time/time_service/services/etc:time.para",
+    "//base/time/time_service/services/etc:time.para.dac",
+    "//base/time/time_service/services/etc/init:timeservice.cfg",
+    "//base/time/time_service/services/profile:time_time_service_sa_profiles",
+
+  ]
+}
+
+group("resource_management") {
+  deps = [
+    "//base/global/resource_management/frameworks/resmgr:global_resmgr",
+    "//base/global/resource_management/frameworks/resmgr:librawfile",
+    "//base/global/resource_management/frameworks/resmgr:ohresmgr",
+    "//base/global/resource_management/interfaces/js/innerkits/core:resmgr_napi_core",
+    "//base/global/resource_management/interfaces/js/kits:resourcemanager",
+    "//base/global/resource_management/interfaces/js/kits:sendableresourcemanager",
+  ]
+}
+
+group("preinstall") {
+  deps = [ 
+     "//oneir/preinstall-config:preinstall-config",
+     "//base/security/appverify/interfaces/innerkits/appverify/config:trusted_root_ca",
+     "//base/security/appverify/interfaces/innerkits/appverify/config:trusted_apps_sources",
+  ]
+}
+
+
+group("arkui_napi_animations") {
+  deps = [ "//foundation/arkui/ace_engine/interfaces/napi/kits:animator" ]
+}
+
+
+group("ability_napi") {
+  _n = "//foundation/ability/ability_runtime/frameworks/js/napi"
+  deps = [
+    "$_n/ability:uiability",
+    "$_n/service_extension_ability:serviceextensionability",
+    "$_n/app/ability_stage:abilitystage",
+    "$_n/ui_extension_ability:uiextensionability_napi",
+    "$_n/ability_constant:abilityconstant",
+    "$_n/configuration_constant:configurationconstant",
+    "$_n/application_context_constant:contextconstant_napi",
+    "$_n/wantConstant:wantconstant_napi",
+    "$_n/ability_manager:abilitymanager",
+    "$_n/app/js_app_manager:appmanager",
+    "$_n/js_mission_manager:missionmanager",
+    "$_n/application:application_napi",
+    "$_n/wantagent/ability_want_agent:wantagent_napi",
+  ]
+}
+
+
+
+group("bundle_napi") {
+  _b = "//foundation/bundlemanager/bundle_framework/interfaces/kits/js"
+  deps = [
+    "$_b/bundle_manager:bundlemanager",
+    "$_b/launcher_bundle_manager:launcherbundlemanager",
+    "$_b/bundle_monitor:bundlemonitor",
+    "$_b/bundle_resource:bundleresourcemanager",
+    "$_b/bundlemgr:bundle",
+  ]
+}
+
+
+group("global_napi") {
+  _i = "//base/global/i18n/frameworks/intl"
+  deps = [
+    "//base/global/resource_management/interfaces/js/kits:resourcemanager",
+    "//base/global/i18n/interfaces/js/kits:i18n",
+    "//base/global/i18n/interfaces/js/kits:intl",
+    "//base/customization/config_policy/interfaces/kits/js:configpolicy",
+    "//base/startup/init/interfaces/kits/jskits:deviceinfo",
+    "//base/startup/init/interfaces/kits/jskits:systemparameter",
+    "//base/startup/init/interfaces/kits/jskits:systemparameterenhance",
+    "//foundation/arkui/ui_appearance/interfaces/kits/napi:uiappearance",
+
+    # конфиги /system/etc|usr/ohos_locale_config
+    "$_i:config_locales_xml",
+    "$_i:config_locales_old_xml",
+    "$_i:i18n_param_config_xml",
+    "$_i:CN_phonenumber_xml",
+    "$_i:GB_phonenumber_xml",
+    "$_i:common_phonenumber_xml",
+    "$_i:zh_datetime_xml",
+    "$_i:en_datetime_xml",
+    "$_i:common_datetime_xml",
+    "$_i:lang_supported_locales",
+    "$_i:zh_Hans_lang_xml",
+    "$_i:zh_Hant_lang_xml",
+    "$_i:zh_Hant_HK_lang_xml",
+    "$_i:bo_lang_xml",
+    "$_i:ug_lang_xml",
+    "$_i:zh_Hans_timezone_xml",
+    "$_i:en_Latn_lang_xml",
+    "$_i:root_timezone_xml",
+    "$_i:timezones_xml",
+    "$_i:region_supported_locales_xml",
+    "$_i:dialect_languages_xml",
+  ]
+}
+
+
+
+group("data_napi") {
+  _d = "//foundation/distributeddatamgr"
+  _c = "//base/notification/common_event_service/interfaces/kits/napi"
+  deps = [
+    "$_d/preferences/frameworks/js/napi/preferences:preferences",
+    "$_d/preferences/frameworks/js/napi/storage:storage",
+    "$_d/relational_store/frameworks/js/napi/relationalstore:relationalstore",
+    "$_d/data_share/frameworks/js/napi/dataShare:datashare",
+    "$_d/data_share/frameworks/js/napi/dataShare:datasharepredicates",
+    "$_c/common_event:commonevent",
+    "$_c/napi_common_event:commoneventmanager",
+    "//base/account/os_account/interfaces/kits/napi/osaccount:osaccount",
+    "//base/notification/eventhandler/frameworks/napi:emitter",
+    "//applications/standard/settings/napi/settings:settings",
+  ]
+}
+
+
+group("runtime_napi") {
+  _e = "//commonlibrary/ets_utils"
+  deps = [
+    "$_e/js_util_module/util:util",
+    "$_e/js_util_module/json:json",
+    "$_e/js_util_module/container:container_packages",
+    "$_e/js_util_module/collections:collections",
+    "$_e/js_concurrent_module/utils:utils",
+    "$_e/js_concurrent_module/worker:worker",
+    "$_e/js_concurrent_module/taskpool:taskpool",
+    "$_e/js_api_module/buffer:buffer",
+    "$_e/js_api_module/fastbuffer:fastbuffer",
+    "$_e/js_api_module/convertxml:convertxml",
+    "$_e/js_api_module/xml:xml",
+    "$_e/js_api_module/uri:uri",
+    "$_e/js_api_module/url:url",
+    "$_e/js_sys_module/process:process",
+    "//foundation/communication/ipc/interfaces/kits/js/napi:rpc",
+    "//base/hiviewdfx/hilog/interfaces/js/kits/napi:libhilognapi",
+  ]
+}
+
+
+group("graphics_napi") {
+  _g = "//foundation/graphic/graphic_2d"
+  deps = [
+    "$_g/interfaces/kits/napi/graphic/drawing:drawing_napi",
+    "$_g/frameworks/text/interface/mlb/napi:text_napi",
+    "$_g/interfaces/kits/napi/graphic/effect_kit:effectkit",
+    "$_g/interfaces/kits/napi/graphic/hyper_graphic_manager:libhgmnapi",
+    "//foundation/multimedia/image_framework/interfaces/kits/js/common:image_napi",
+  ]
+}
+
+
+group("shell_napi") {
+  deps = [
+    "//base/theme/wallpaper_mgr/frameworks/js/napi:wallpaper",
+    "//base/notification/distributed_notification_service/frameworks/js/napi/src/manager:notificationmanager",
+    "//base/notification/distributed_notification_service/frameworks/js/napi/src/subscribe:notificationsubscribe",
+    "//foundation/bundlemanager/bundle_framework/interfaces/kits/js/shortcut_manager:shortcutmanager",
+    "//foundation/bundlemanager/bundle_framework/interfaces/kits/js/installer:installer",
+    "//base/time/time_service/framework/js/napi/system_date_time:systemdatetime",
+    "//base/time/time_service/framework/js/napi/system_timer:systemtimer",
+    "//base/security/access_token/frameworks/js/napi/accesstoken:libabilityaccessctrl",
+    "//foundation/barrierfree/accessibility/interfaces/kits/napi:accessibility_napi",
+    "//foundation/barrierfree/accessibility/interfaces/kits/napi/accessibility_config:config_napi",
+    "//foundation/ability/ability_runtime/frameworks/js/napi/uri_permission:uripermissionmanager_napi",
+    "//foundation/distributeddatamgr/data_share/frameworks/js/napi/datashare_ext_ability:datashareextensionability_napi",
+    "//foundation/ability/form_fwk/frameworks/js/napi:formhost",
+    "//foundation/ability/form_fwk/frameworks/js/napi:forminfo",
+    "//foundation/ability/form_fwk/frameworks/js/napi:formextensionability", 
+  ]
+}
+
+
+group("files_debug_napi") {
+  _f = "//foundation/filemanagement/file_api/interfaces/kits/js"
+  deps = [
+    "$_f:fs",
+    "$_f:fileio",
+    "//foundation/filemanagement/app_file_service/interfaces/kits/js:fileuri",
+    "//foundation/bundlemanager/bundle_framework/interfaces/kits/js/zip:zlib",
+    "//base/hiviewdfx/hisysevent/interfaces/js/kits/napi:hisysevent_napi",
+    "//base/hiviewdfx/hitrace/interfaces/js/kits/napi:hitracemeter_napi",
+    "//base/hiviewdfx/hitrace/interfaces/js/kits/napi:hitracechain_napi",
+    "//base/sensors/sensor/frameworks/js/napi:libsensor",
+    "//base/sensors/miscdevice/frameworks/js/napi:vibrator",
+  ]
+}
+group("power_napi") {
+  _p = "//base/powermgr"
+  deps = [
+    "$_p/power_manager/frameworks/napi/power:power",
+    "$_p/power_manager/frameworks/napi/runninglock:runninglock",
+    "$_p/display_manager/state_manager/frameworks/napi:brightness",
+    "$_p/battery_manager/frameworks/napi:batteryinfo",
+    "$_p/battery_manager/frameworks/napi:charger",
+    "$_p/thermal_manager/frameworks/napi:thermal",
+    "//base/theme/screenlock_mgr/frameworks/js/napi:screenlock",
+    "//base/useriam/user_auth_framework/frameworks/js/napi/user_auth:userauth",
+  ]
+}
+
+
+group("input_napi") {
+  _m = "//foundation/multimodalinput/input/frameworks/napi"
+  deps = [
+    "$_m/key_event:keyevent",
+    "$_m/key_code:keycode",
+    "$_m/mouse_event:mouseevent",
+    "$_m/touch_event:touchevent",
+    "$_m/gesture_event:gestureevent",
+    "$_m/pointer:pointer",
+    "$_m/input_monitor:inputmonitor",
+    "$_m/input_consumer:inputconsumer",
+    "$_m/short_key:shortkey",
+    "$_m/input_device:inputdevice",
+    "//base/inputmethod/imf/frameworks/js/napi/inputmethodclient:inputmethod",
+    "//foundation/distributeddatamgr/pasteboard/interfaces/kits:pasteboard_napi",   # уточним
+  ]
+}
+
+
+group("net_napi") {
+  _c = "//foundation/communication"
+  _b = "$_c/bluetooth/frameworks/js/napi/src"
+  deps = [
+    "$_c/netmanager_base/frameworks/js/napi/connection:connection",
+    "$_c/netmanager_base/frameworks/js/napi/netstats:statistics",
+    "$_c/netmanager_ext/frameworks/js/napi/sharing:sharing",
+    "$_c/netstack/frameworks/js/napi/http:http",
+    "$_c/wifi/wifi/frameworks/js/napi:wifimanager",
+    "$_b/access:access",
+    "$_b/connection:connection",
+    "$_b/constant:constant",
+    "$_b/a2dp:a2dp",
+    "$_b/hfp:hfp",
+    "$_b/hid:hid",
+    "$_c/nfc/frameworks/js/napi/controller:controller",
+    "//base/location/location/frameworks/js/napi:geolocationmanager",
+  ]
+}
+
+group("media_napi") {
+  _m = "//foundation/multimedia"
+  deps = [
+    "$_m/audio_framework/frameworks/js/napi:audio",
+    "$_m/player_framework/interfaces/kits/js:media",
+    "$_m/player_framework/frameworks/js/system_sound_manager:systemsoundmanager",
+    "$_m/av_session/frameworks/js/napi/session:avsession_napi",
+    "$_m/av_session/avpicker:avcastpicker",
+    "$_m/av_session/avpicker:avcastpickerparam",
+    "$_m/camera_framework/interfaces/kits/js/camera_napi:camera_napi",
+  ]
+}
+
+
+group("misc_napi") {
+  deps = [
+    "//foundation/resourceschedule/device_usage_statistics:usagestatistics",
+    "//foundation/resourceschedule/work_scheduler/interfaces/kits/js:workscheduler",
+    "//foundation/distributedhardware/device_manager/interfaces/kits/js4.0:distributeddevicemanager",
+    "//base/account/os_account/interfaces/kits/napi/distributedaccount:distributedaccount",
+    "//base/customization/enterprise_device_management/interfaces/kits/admin_manager:adminmanager",
+    "//base/security/crypto_framework/frameworks/js/napi/crypto:cryptoframework_napi",
+    "//foundation/distributeddatamgr/udmf/interfaces/jskits:unifieddatachannel_napi",
+    "//foundation/distributeddatamgr/udmf/interfaces/jskits:uniformtypedescriptor_napi",
+    "//foundation/graphic/graphic_2d/interfaces/kits/napi/graphic/ui_effect:uieffect_napi",
+    "//foundation/ability/ability_runtime/frameworks/js/napi/insight_intent/insight_intent_executor:insightintentexecutor_napi",
+    "//foundation/ability/ability_runtime/frameworks/js/napi/featureAbility:featureability",
+    "//foundation/resourceschedule/work_scheduler/interfaces/kits/js/napi/work_scheduler_extension:workschedulerextensionability_napi",
+    "//foundation/resourceschedule/work_scheduler/interfaces/kits/js/napi/work_scheduler_extension_context:workschedulerextensioncontext_napi",
+  ]
+}
+
+
+group("all") {
+  deps = [
+    ":atm",
+    ":sa_main",
+  ]
+}
 
 # ArkUI (ace_engine) для динамического ArkTS: реализация, NAPI, компоненты.
 # Без статического ArkTS 1.2 (arkts_frontend/arkoala), Cangjie и инструментов.
@@ -665,116 +968,5 @@ group("ace_engine") {
     "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_select",
     "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_bubble",
     "//foundation/arkui/ace_engine/adapter/ohos/build:arkui_folderstack",
-  ]
-}
-
-group("ace_unittest_base") {
-  testonly = true
-  deps = [ "//foundation/arkui/ace_engine/test/unittest/base:base_unittest" ]
-}
-
-
-# stub.an — машинный код asm-интерпретатора ARK (обработчики байткодов, вход в интерпретатор,
-# быстрые пути встроенных функций), генерируется ark_stub_compiler под целевую архитектуру.
-# Без него ARK не может исполнить ни одного ArkTS/JS-кода: вызов AsmInterpreterEntry идёт по адресу 0.
-group("ark_stub") {
-  deps = [ "//arkcompiler/ets_runtime/ecmascript/compiler:stub.an" ]
-}
-
-
-group("time_service") {
-  deps = [
-    "//base/time/time_service/services:time_system_ability",
-    "//base/time/time_service/services/etc:time.para",
-    "//base/time/time_service/services/etc:time.para.dac",
-    "//base/time/time_service/services/etc/init:timeservice.cfg",
-    "//base/time/time_service/services/profile:time_time_service_sa_profiles",
-  ]
-}
-
-group("resource_management") {
-  deps = [
-    "//base/global/resource_management/frameworks/resmgr:global_resmgr",
-    "//base/global/resource_management/frameworks/resmgr:librawfile",
-    "//base/global/resource_management/frameworks/resmgr:ohresmgr",
-    "//base/global/resource_management/interfaces/js/innerkits/core:resmgr_napi_core",
-    "//base/global/resource_management/interfaces/js/kits:resourcemanager",
-    "//base/global/resource_management/interfaces/js/kits:sendableresourcemanager",
-  ]
-}
-
-group("preinstall") {
-  deps = [ 
-     "//oneir/preinstall-config:preinstall-config",
-     "//base/security/appverify/interfaces/innerkits/appverify/config:trusted_root_ca",
-     "//base/security/appverify/interfaces/innerkits/appverify/config:trusted_apps_sources",
-  ]
-}
-
-
-group("arkui_napi_animations") {
-  deps = [ "//foundation/arkui/ace_engine/interfaces/napi/kits:animator" ]
-}
-
-group("ability_napi") {
-  _n = "//foundation/ability/ability_runtime/frameworks/js/napi"
-  deps = [
-    "$_n/ability:uiability",
-    "$_n/service_extension_ability:serviceextensionability",
-    "$_n/app/ability_stage:abilitystage",
-    "$_n/ui_extension_ability:uiextensionability_napi",
-    "$_n/ability_constant:abilityconstant",
-    "$_n/configuration_constant:configurationconstant",
-    "$_n/application_context_constant:contextconstant_napi",
-    "$_n/wantConstant:wantconstant_napi",
-    "$_n/ability_manager:abilitymanager",
-    "$_n/app/js_app_manager:appmanager",
-    "$_n/js_mission_manager:missionmanager",
-    "$_n/application:application_napi",
-    "$_n/wantagent/ability_want_agent:wantagent_napi",
-  ]
-}
-
-group("global_napi") {
-  _i = "//base/global/i18n/frameworks/intl"
-  deps = [
-    "//base/global/resource_management/interfaces/js/kits:resourcemanager",
-    "//base/global/i18n/interfaces/js/kits:i18n",
-    "//base/global/i18n/interfaces/js/kits:intl",
-    "//base/customization/config_policy/interfaces/kits/js:configpolicy",
-    "//base/startup/init/interfaces/kits/jskits:deviceinfo",
-    "//base/startup/init/interfaces/kits/jskits:systemparameter",
-    "//base/startup/init/interfaces/kits/jskits:systemparameterenhance",
-    "//foundation/arkui/ui_appearance/interfaces/kits/napi:uiappearance",
-
-    # конфиги /system/etc|usr/ohos_locale_config
-    "$_i:config_locales_xml",
-    "$_i:config_locales_old_xml",
-    "$_i:i18n_param_config_xml",
-    "$_i:CN_phonenumber_xml",
-    "$_i:GB_phonenumber_xml",
-    "$_i:common_phonenumber_xml",
-    "$_i:zh_datetime_xml",
-    "$_i:en_datetime_xml",
-    "$_i:common_datetime_xml",
-    "$_i:lang_supported_locales",
-    "$_i:zh_Hans_lang_xml",
-    "$_i:zh_Hant_lang_xml",
-    "$_i:zh_Hant_HK_lang_xml",
-    "$_i:bo_lang_xml",
-    "$_i:ug_lang_xml",
-    "$_i:zh_Hans_timezone_xml",
-    "$_i:en_Latn_lang_xml",
-    "$_i:root_timezone_xml",
-    "$_i:timezones_xml",
-    "$_i:region_supported_locales_xml",
-    "$_i:dialect_languages_xml",
-  ]
-}
-
-group("all") {
-  deps = [
-    ":atm",
-    ":sa_main",
   ]
 }
