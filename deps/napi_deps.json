@@ -329,5 +329,21 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/work_scheduler/interfaces/kits/js/napi/work_scheduler_extension_context/workschedulerextensioncontext_napi_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/work_scheduler/interfaces/kits/js/workscheduler_module_info.json"}
         ]
+    },{
+        "name": "ability-runtime-ext",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/ability_context/abilitycontext_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/app/ability_stage/abilitystage_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/app/ability_stage_context/abilitystagecontext_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/app/application_context/applicationcontext_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/app/context/context_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/extensioncontext/extensioncontext_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/service_extension_ability/serviceextensionability_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/service_extension_context/serviceextensioncontext_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/uri_permission/uripermissionmanager_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/native/ability/native/service_extension_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/extension_ability/extensionability_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/native/ability/native/service_extension_module_module_info.json"}
+        ]
     }
 ]
