@@ -1878,6 +1878,27 @@
         "values":[
             {"type": "file", "src": "oneir/hap-builder/out/pc_sceneboard-default-signed.hap", "dst": "/system/app/SceneBoard/SceneBoard.hap", "mode": "0644"}
         ]
+    },{
+        "name": "ets-runtime",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/arkcompiler/runtime_core/arkplatform/libarkplatform_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/arkcompiler/runtime_core/static_core/plugins/ets/runtime/interop_js/ets_interop_js_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/arkcompiler/runtime_core/static_core/plugins/ets/runtime/interop_js/etsstdlib_install_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/ets_environment/frameworks/ets_environment/ets_environment_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/ets/ani/ani_observer/ani_observer_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/ets/ani/caller_complex/caller_complex_ani_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/ets/ani/dialog_request_info/dialog_request_info_ani_kit_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/ets/ani/ui_extension_callback/ani_ui_extension_callback_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/native/ability/native/insight_intent_executor_ani_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/native/ability/native/ui_ability_ani_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/native/ability/native/ui_service_extension_connection_ani_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/native/appkit/ability_stage_ani_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/communication/ipc/ipc/native/src/ani/rpc/rpc_ani_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/interfaces/inner_api/ani_base_context/ani_base_context_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/frameworks/kits/taihe/image_taihe_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/graphic/graphic_2d/interfaces/kits/ani/color_manager/ani_color_space_object_convertor_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/ani/window_runtime/windowstageani_kit_module_info.json"}
+        ]
     }
 
 ]
