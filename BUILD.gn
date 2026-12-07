@@ -1,9 +1,3 @@
-# Фрагмент arkvm/BUILD.gn: замените им group("all"), остальное в файле не трогайте.
-# Переменные $_ipc и $_tc и локальные цели (:sa_main, :samgr_client, ...)
-# определены выше в этом же файле.
-
-# Только ATM и его библиотеки (token_setproc, rdb и пр. подтянутся по зависимостям).
-#   prebuilts/build-tools/linux-x86/bin/ninja -C out/arkvm arkvm:atm -w dupbuild=warn
 import("//build/ohos.gni")
 
 _tc = "//build/toolchain/ohos:ohos_clang_x86_64"
