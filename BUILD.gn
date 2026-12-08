@@ -930,6 +930,15 @@ group("ets_runtime") {
   ]
 }
 
+group("selinux") {
+  deps = [
+    "//base/security/selinux_adapter:selinux_group",
+    "//base/startup/init/services/init/standard:init",
+    "//base/startup/init/ueventd:ueventd",
+    "//base/startup/init/services/begetctl:begetctl",
+  ]
+}
+
 group("all") {
   deps = [
     ":atm",
