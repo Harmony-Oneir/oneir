@@ -66,7 +66,8 @@
       },
       {"type": "module_info", "src": "out/oneir/obj/third_party/toybox/toybox_module_info.json"},         
       {"type":"file", "src": "oneir/rootfs/vendor/etc/init.x86_64_oneir.cfg", "dst": "vendor/etc/init.x86_64_oneir.cfg", "mode": "0644"},
-      {"type": "file", "src": "oneir/rootfs/system/etc/param/oneir.para.dac", "dst": "system/etc/param/oneir.para.dac", "mode": "0644"}
+      {"type": "file", "src": "oneir/rootfs/system/etc/param/oneir.para.dac", "dst": "system/etc/param/oneir.para.dac", "mode": "0644"},
+      {"type": "file", "src": "oneir/rootfs/vendor/etc/param/oneir.para", "dst": "vendor/etc/param/oneir.para", "mode": "0644"}
     ]
    },
    {
@@ -1151,10 +1152,10 @@
          {"type": "module_info", "src": "out/oneir/obj/base/startup/init/services/etc/init.cfg_module_info.json"},
          {"type":"file", "src": "oneir/rootfs/system/etc/init.cfg", "dst":"system/etc/init.cfg",  "mode": "0644"},
          {"type":"file", "src": "oneir/rootfs/system/etc/init/console.cfg", "dst":"system/etc/init/console.cfg",  "mode": "0644"},
-         {"type": "module_info", "src": "out/oneir/obj/base/startup/init/services/modules/reboot/rebootmodule_module_info.json"},
-         {"type": "module_info", "src": "out/oneir/obj/base/startup/init/services/etc/init.reboot_module_info.json"},
-         {"type": "module_info", "src": "out/oneir/obj/base/startup/init/interfaces/innerkits/init_module_engine/libinit_module_engine_module_info.json"},
-         {"type": "module_info", "src": "out/oneir/obj/base/startup/init/services/etc/ueventd.cfg_module_info.json"}
+{"type": "module_info", "src": "out/oneir/obj/base/startup/init/services/modules/reboot/rebootmodule_module_info.json"},
+{"type": "module_info", "src": "out/oneir/obj/base/startup/init/services/etc/init.reboot_module_info.json"},
+{"type": "module_info", "src": "out/oneir/obj/base/startup/init/interfaces/innerkits/init_module_engine/libinit_module_engine_module_info.json"},
+{"type": "module_info", "src": "out/oneir/obj/base/startup/init/services/etc/ueventd.cfg_module_info.json"}
       ]
    }
 ]
