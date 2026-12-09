@@ -936,6 +936,7 @@ group("selinux") {
     "//base/startup/init/services/init/standard:init",
     "//base/startup/init/ueventd:ueventd",
     "//base/startup/init/services/begetctl:begetctl",
+    "//base/startup/init/services/modules/selinux:selinuxadp",
   ]
 }
 
