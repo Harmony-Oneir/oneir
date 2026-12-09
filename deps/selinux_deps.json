@@ -31,7 +31,7 @@
             {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/secilc_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/selinux_check_access_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/selinuxexeccon_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/obj/base/startup/init/services/modules/selinux/selinuxadp_module_info.json"},,
+            {"type": "module_info", "src": "out/oneir/obj/base/startup/init/services/modules/selinux/selinuxadp_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/setenforce_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/setfilecon_module_info.json"}
         ]
