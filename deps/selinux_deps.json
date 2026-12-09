@@ -1,0 +1,39 @@
+[
+    {
+        "name": "selinux",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/app_allow_cfg_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/build_sepolicy_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/file_contexts_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/hap_restorecon_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/hdf_service_contexts_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/ignore_cfg_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/libhap_restorecon_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/libload_policy_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/libparaperm_checker_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/librestorecon_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/libservice_checker_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/load_policy_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/param_check_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/parameter_contexts_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/restorecon_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/sehap_contexts_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/service_check_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/selinux_adapter/service_contexts_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/pcre2/libpcre2_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/chkcon_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/getenforce_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/getfilecon_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/getpidcon_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/libselinux_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/libsepol_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/secilc_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/selinux_check_access_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/selinuxexeccon_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/startup/init/services/modules/selinux/selinuxadp_module_info.json"},,
+            {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/setenforce_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/selinux/setfilecon_module_info.json"}
+        ]
+    }
+]
