@@ -1532,3 +1532,16 @@ group("minimal") {
     ":samgr",
   ]
 }
+
+group("connectivity") {
+  deps = [
+   "//oneir/hdf_config/uhdf:hdf_config",
+   ":oneir_bluetooth",
+   ":net_all",
+   ":network",
+   ":netstack",
+   ":hdf_wlan",
+   ":hdf_wlan",
+   
+  ]
+}
