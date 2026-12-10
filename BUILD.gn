@@ -1513,3 +1513,22 @@ group("ets_framework_abc") {
     # "//third_party/mindspore/mindspore-src/source/mindspore-lite/src/litert/taihe/ability_delegator:mindspore_ani_etc",  # mindspore: нет drivers_interface_nnrt
   ]
 }
+
+
+
+group("minimal") {
+  deps = [
+    ":atm",
+    ":ces",
+    ":sa_main",
+    ":hdf",
+    ":hilog",
+    ":hidumper",
+    ":hiview",
+    ":hitrace",
+    ":hdcd",
+    ":hdc_host_linux",
+    ":param_service",
+    ":samgr",
+  ]
+}
