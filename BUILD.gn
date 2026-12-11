@@ -1545,3 +1545,14 @@ group("connectivity") {
    
   ]
 }
+
+group("graphics") {
+  deps = [
+     "//third_party/libdrm:libdrm",
+     "//third_party/zlib:libz",
+     "//foundation/resourceschedule/qos_manager/frameworks/native:qos_ndk",
+     "//foundation/graphic/graphic_2d/frameworks/vulkan_layers:vulkan_swapchain_layer",
+     "//foundation/graphic/graphic_2d/frameworks/vulkan_layers:vulkan_swapchain_layer_json",
+     ":oneir_graphics",
+  ]
+}
