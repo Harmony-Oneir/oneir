@@ -1515,7 +1515,6 @@ group("ets_framework_abc") {
 }
 
 
-
 group("minimal") {
   deps = [
     ":atm",
@@ -1536,15 +1535,17 @@ group("minimal") {
 group("connectivity") {
   deps = [
    "//oneir/hdf_config/uhdf:hdf_config",
-   ":oneir_bluetooth",
+   ":oneir_bluetooth", 
    ":net_all",
    ":network",
    ":netstack",
    ":hdf_wlan",
    ":hdf_wlan",
-   
+
   ]
 }
+
+
 
 group("graphics") {
   deps = [
@@ -1557,8 +1558,47 @@ group("graphics") {
   ]
 }
 
+
 group("services") {
   deps = [
    ":time_service" 
+  ]
+}
+
+group("hap_all") {
+  deps = [
+   ":storage",
+   ":storage_manager",
+   ":bms",
+   ":os_account",
+   ":ability_manager",
+   ":installs",
+   ":appspawn",
+   ":resource_management",
+   ":tools_bm_aa",
+   ":ace_engine",
+   ":ark_stub",
+   ":ets_runtime",
+   ":ets_framework_abc",
+   ":window_manager",
+  ]
+}
+
+group("napi") {
+  deps = [
+   ":arkui_napi_animations",
+   ":ability_napi",
+   ":bundle_napi",
+   ":data_napi",
+   ":files_debug_napi",
+   ":graphics_napi",
+   ":input_napi",
+   ":media_napi",
+   ":misc_napi",
+   ":net_napi",
+   ":power_napi",
+   ":global_napi",
+   ":runtime_napi",
+   ":shell_napi",
   ]
 }
