@@ -1556,3 +1556,9 @@ group("graphics") {
      ":oneir_graphics",
   ]
 }
+
+group("services") {
+  deps = [
+   ":time_service" 
+  ]
+}
