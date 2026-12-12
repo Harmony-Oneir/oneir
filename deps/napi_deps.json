@@ -20,6 +20,10 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/service_extension_ability/serviceextensionability_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/ui_extension_ability/uiextensionability_napi_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/wantConstant/wantconstant_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/app/environment_callback/environmentcallback_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/insight_intent/insight_intent/insightintent_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/form_fwk/frameworks/js/napi/formbindingdata_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/form_fwk/frameworks/js/napi/formprovider_napi_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/wantagent/ability_want_agent/wantagent_napi_module_info.json"}
         ]
     },{
@@ -97,7 +101,10 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/preferences/frameworks/js/napi/preferences/preferences_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/preferences/frameworks/js/napi/storage/storage_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/relational_store/frameworks/js/napi/relationalstore/relationalstore_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/data_share/frameworks/js/napi/dataShare/datashare_jscommon_module_info.json"}
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/data_share/frameworks/js/napi/dataShare/datashare_jscommon_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/relational_store/frameworks/js/napi/rdb/rdb_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/relational_store/frameworks/js/napi/rdb/napi_rdb_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/relational_store/frameworks/js/napi/sendablerelationalstore/sendablerelationalstore_module_info.json"}
         ]
     },{
         "name": "runtime-napi",
@@ -198,7 +205,10 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/file_api/interfaces/kits/native/task_signal_native_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/file_api/interfaces/kits/rust/rust_file_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/file_api/utils/filemgmt_libn/filemgmt_libn_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/file_api/utils/filemgmt_libfs/filemgmt_libfs_module_info.json"}
+            {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/disk_manager/interfaces/kits/js/volumemanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/file_api/utils/filemgmt_libfs/filemgmt_libfs_module_info.json"},
+                        {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/storage_service/interfaces/kits/js/storage_manager/keymanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/user_file_service/frameworks/js/napi/file_extension_info_module/fileextensioninfo_module_info.json"}
         ]
     },{
         "name": "power-napi",
@@ -229,7 +239,8 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/frameworks/napi/mouse_event/mouseevent_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/frameworks/napi/pointer/pointer_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/frameworks/napi/short_key/shortkey_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/frameworks/napi/touch_event/touchevent_module_info.json"}
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/frameworks/napi/touch_event/touchevent_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/frameworks/napi/intention_code/intentioncode_module_info.json"}
         ]
     },{
         "name": "net-napi",
@@ -261,7 +272,13 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/communication/nfc/interfaces/inner_api/controller/nfc_inner_kits_controller_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/communication/wifi/wifi/frameworks/js/napi/wifimanager_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/telephony/cellular_data/frameworks/native/tel_cellular_data_api_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/obj/third_party/curl/curl_shared_http3_module_info.json"}
+            {"type": "module_info", "src": "out/oneir/obj/third_party/curl/curl_shared_http3_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/communication/bluetooth/frameworks/js/napi/src/base_profile/baseprofile_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/telephony/call_manager/frameworks/js/call_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/telephony/core_service/utils/libtel_common_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/telephony/cellular_data/frameworks/js/data_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/telephony/core_service/frameworks/js/network_search/radio_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/telephony/core_service/frameworks/js/sim/sim_module_info.json"}
         ]
     },{
         "name": "media-napi",
@@ -327,7 +344,9 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/work_scheduler/frameworks/workschedclient_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/work_scheduler/interfaces/kits/js/napi/work_scheduler_extension/workschedulerextensionability_napi_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/work_scheduler/interfaces/kits/js/napi/work_scheduler_extension_context/workschedulerextensioncontext_napi_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/work_scheduler/interfaces/kits/js/workscheduler_module_info.json"}
+            {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/work_scheduler/interfaces/kits/js/workscheduler_module_info.json"},
+                        {"type": "module_info", "src": "out/oneir/obj/base/customization/enterprise_device_management/interfaces/kits/location_manager/locationmanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/customization/enterprise_device_management/interfaces/kits/security_manager/securitymanager_module_info.json"}
         ]
     },{
         "name": "ability-runtime-ext",
