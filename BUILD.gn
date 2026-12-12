@@ -670,6 +670,10 @@ group("ability_napi") {
     "$_n/js_mission_manager:missionmanager",
     "$_n/application:application_napi",
     "$_n/wantagent/ability_want_agent:wantagent_napi",
+    "//foundation/ability/ability_runtime/frameworks/js/napi/app/environment_callback:environmentcallback",
+    "//foundation/ability/ability_runtime/frameworks/js/napi/insight_intent/insight_intent:insightintent_napi",
+    "//foundation/ability/form_fwk/frameworks/js/napi:formbindingdata_napi",
+    "//foundation/ability/form_fwk/frameworks/js/napi:formprovider_napi",
   ]
 }
 
@@ -740,6 +744,10 @@ group("data_napi") {
     "//base/account/os_account/interfaces/kits/napi/osaccount:osaccount",
     "//base/notification/eventhandler/frameworks/napi:emitter",
     "//applications/standard/settings/napi/settings:settings",
+    "//foundation/distributeddatamgr/relational_store/frameworks/js/napi/rdb:rdb",
+    "//foundation/distributeddatamgr/relational_store/frameworks/js/napi/relationalstore:relationalstore",
+    "//foundation/distributeddatamgr/relational_store/frameworks/js/napi/sendablerelationalstore:sendablerelationalstore",
+
   ]
 }
 
@@ -813,6 +821,9 @@ group("files_debug_napi") {
     "//base/sensors/sensor/frameworks/js/napi:libsensor",
     "//base/sensors/miscdevice/frameworks/js/napi:vibrator", 
     "//foundation/filemanagement/disk_manager/interfaces/kits/js:volumemanager",
+    "//foundation/filemanagement/storage_service/interfaces/kits/js/storage_manager:keymanager",
+    "//foundation/filemanagement/user_file_service/frameworks/js/napi/file_extension_info_module:fileextensioninfo",
+
   ]
 }
 group("power_napi") {
@@ -844,7 +855,8 @@ group("input_napi") {
     "$_m/short_key:shortkey",
     "$_m/input_device:inputdevice",
     "//base/inputmethod/imf/frameworks/js/napi/inputmethodclient:inputmethod",
-    "//foundation/distributeddatamgr/pasteboard/interfaces/kits:pasteboard_napi",   # уточним
+    "//foundation/distributeddatamgr/pasteboard/interfaces/kits:pasteboard_napi",   # уточ?
+    "//foundation/multimodalinput/input/frameworks/napi/intention_code:intentioncode",
   ]
 }
 
@@ -866,6 +878,12 @@ group("net_napi") {
     "$_b/hid:hid",
     "$_c/nfc/frameworks/js/napi/controller:controller",
     "//base/location/location/frameworks/js/napi:geolocationmanager",
+    "//foundation/communication/bluetooth/frameworks/js/napi/src/base_profile:baseprofile",
+    "//base/telephony/call_manager/frameworks/js:call",
+    "//base/telephony/cellular_data/frameworks/js:data",
+    "//base/telephony/core_service/frameworks/js/network_search:radio",
+    "//base/telephony/core_service/frameworks/js/sim:sim",
+
   ]
 }
 
@@ -898,6 +916,9 @@ group("misc_napi") {
     "//foundation/ability/ability_runtime/frameworks/js/napi/featureAbility:featureability",
     "//foundation/resourceschedule/work_scheduler/interfaces/kits/js/napi/work_scheduler_extension:workschedulerextensionability_napi",
     "//foundation/resourceschedule/work_scheduler/interfaces/kits/js/napi/work_scheduler_extension_context:workschedulerextensioncontext_napi",
+    "//base/customization/enterprise_device_management/interfaces/kits/location_manager:locationmanager",
+    "//base/customization/enterprise_device_management/interfaces/kits/security_manager:securitymanager",
+
   ]
 }
 
