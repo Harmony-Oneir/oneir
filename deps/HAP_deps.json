@@ -2425,5 +2425,22 @@
             {"type": "module_info", "src": "out/oneir/obj/base/theme/wallpaper_mgr/utils/wallpaper_utils_module_info.json"},
             {"type": "file", "src": "base/theme/wallpaper_mgr/services/profile/3705.json", "dst": "system/profile/wallpaper_service.json", "mode": "0644"}
         ]
+    },{
+        "name": "image-plugins",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/formatagentplugin/formatagentmetadata_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/formatagentplugin/imageformatagent_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/libextplugin/avifimpl_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/libextplugin/extplugin_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/libextplugin/extpluginmetadata_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/libextplugin/heifimpl_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/libextplugin/heifparser_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/libsvgplugin/svgplugin_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/libsvgplugin/svgpluginmetadata_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/librawplugin/rawplugin_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/codec/image/v2_1/libimage_proxy_2.1_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/libjpegplugin/jpegplugin_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/dav1d/dav1d_ohos_module_info.json"}
+        ]
     }
 ]
