@@ -811,7 +811,8 @@ group("files_debug_napi") {
     "//base/hiviewdfx/hitrace/interfaces/js/kits/napi:hitracemeter_napi",
     "//base/hiviewdfx/hitrace/interfaces/js/kits/napi:hitracechain_napi",
     "//base/sensors/sensor/frameworks/js/napi:libsensor",
-    "//base/sensors/miscdevice/frameworks/js/napi:vibrator",
+    "//base/sensors/miscdevice/frameworks/js/napi:vibrator", 
+    "//foundation/filemanagement/disk_manager/interfaces/kits/js:volumemanager",
   ]
 }
 group("power_napi") {
