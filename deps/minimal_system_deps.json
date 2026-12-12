@@ -126,8 +126,10 @@
          {"type": "module_info", "src": "out/oneir/obj/base/hiviewdfx/faultloggerd/interfaces/rust/stacktrace/stacktrace_rust_module_info.json"},
          {"type": "module_info", "src": "out/oneir/obj/base/hiviewdfx/faultloggerd/interfaces/rust/rustc_demangle/rustc_demangle_module_info.json"},
          {"type": "module_info", "src": "out/oneir/obj/base/hiviewdfx/faultloggerd/services/faultloggerd.para_module_info.json"},
-         {"type": "module_info", "src": "out/oneir/obj/base/hiviewdfx/faultloggerd/services/faultloggerd.para.dac_module_info.json"
-      }
+         {"type": "module_info", "src": "out/oneir/obj/base/hiviewdfx/faultloggerd/services/faultloggerd.para.dac_module_info.json"},
+         {"type": "module_info", "src": "out/oneir/obj/base/hiviewdfx/faultloggerd/services/faultloggerd_config.json_module_info.json"},
+         {"type": "module_info", "src": "out/oneir/obj/base/hiviewdfx/faultloggerd/services/faultlogger.conf_module_info.json"},
+         {"type": "module_info", "src": "out/oneir/obj/base/hiviewdfx/faultloggerd/services/fault_coredump.json_module_info.json"}
       ]
    },
    {
