@@ -674,6 +674,7 @@ group("ability_napi") {
     "//foundation/ability/ability_runtime/frameworks/js/napi/insight_intent/insight_intent:insightintent_napi",
     "//foundation/ability/form_fwk/frameworks/js/napi:formbindingdata_napi",
     "//foundation/ability/form_fwk/frameworks/js/napi:formprovider_napi",
+    "//foundation/ability/ability_runtime/frameworks/js/napi/wantagent:wantagent",
   ]
 }
 
@@ -855,7 +856,7 @@ group("input_napi") {
     "$_m/short_key:shortkey",
     "$_m/input_device:inputdevice",
     "//base/inputmethod/imf/frameworks/js/napi/inputmethodclient:inputmethod",
-    "//foundation/distributeddatamgr/pasteboard/interfaces/kits:pasteboard_napi",   # уточ?
+    "//foundation/distributeddatamgr/pasteboard/interfaces/kits:pasteboard_napi",   # уточ�
     "//foundation/multimodalinput/input/frameworks/napi/intention_code:intentioncode",
   ]
 }
