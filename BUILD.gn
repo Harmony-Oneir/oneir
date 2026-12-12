@@ -726,6 +726,7 @@ group("global_napi") {
     "$_i:timezones_xml",
     "$_i:region_supported_locales_xml",
     "$_i:dialect_languages_xml",
+     "//third_party/icu/ohos_icu4c:ohos_icudat",
   ]
 }
 
