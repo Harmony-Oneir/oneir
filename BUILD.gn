@@ -1,9 +1,3 @@
-# Фрагмент arkvm/BUILD.gn: замените им group("all"), остальное в файле не трогайте.
-# Переменные $_ipc и $_tc и локальные цели (:sa_main, :samgr_client, ...)
-# определены выше в этом же файле.
-
-# Только ATM и его библиотеки (token_setproc, rdb и пр. подтянутся по зависимостям).
-#   prebuilts/build-tools/linux-x86/bin/ninja -C out/arkvm arkvm:atm -w dupbuild=warn
 import("//build/ohos.gni")
 
 _tc = "//build/toolchain/ohos:ohos_clang_x86_64"
@@ -1553,6 +1547,24 @@ group("system_resources") {
 }
 
 
+group("wallpaper") {
+  deps = [
+    "//base/theme/wallpaper_mgr/services:wallpaper_service",
+    "//base/theme/wallpaper_mgr/services/profile:wallpaper_sa_profiles",
+    "//base/theme/wallpaper_mgr/services/etc/init:wallpaperservice.rc",
+    "//base/theme/wallpaper_mgr/frameworks/native:wallpapermanager",
+    "//base/theme/wallpaper_mgr/frameworks/native:wallpaperdefault.jpeg",
+    "//base/theme/wallpaper_mgr/frameworks/native:wallpaperlockdefault.jpeg",
+    "//base/theme/wallpaper_mgr/frameworks/js/napi:wallpaper",
+    "//base/theme/wallpaper_mgr/frameworks/kits/extension:wallpaperextensionability",
+    "//base/theme/wallpaper_mgr/frameworks/kits/extension:wallpaper_extension_module",
+    "//base/theme/wallpaper_mgr/frameworks/js/napi/wallpaperextensionability:wallpaperextensionability_napi",
+    "//base/theme/wallpaper_mgr/frameworks/js/napi/wallpaper_extension_context:wallpaperextensioncontext_napi",
+    "//base/theme/wallpaper_mgr/utils:wallpaper_utils",
+  ]
+}
+
+
 group("minimal") {
   deps = [
     ":atm",
@@ -1620,6 +1632,7 @@ group("hap_all") {
    ":ets_framework_abc",
    ":window_manager",
    ":system_resources",
+   ":wallpaper",
   ]
 }
 
