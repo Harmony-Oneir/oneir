@@ -73,7 +73,8 @@
             {"type": "module_info", "src": "out/oneir/obj/base/global/i18n/frameworks/intl/root_timezone_xml_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/global/i18n/frameworks/intl/timezones_xml_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/global/i18n/frameworks/intl/region_supported_locales_xml_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/obj/base/global/i18n/frameworks/intl/dialect_languages_xml_module_info.json"}
+            {"type": "module_info", "src": "out/oneir/obj/base/global/i18n/frameworks/intl/dialect_languages_xml_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/icu/ohos_icu4c/ohos_icudat_module_info.json"}
         ]
     },{
         "name": "data-napi",
