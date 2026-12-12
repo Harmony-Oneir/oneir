@@ -8,6 +8,7 @@
 #   ./oneir/make.sh //base/x/y:z        — полная метка GN
 #   ./oneir/make.sh base/x/y            — каталог без имени (= //base/x/y:y)
 #   ./oneir/make.sh --out out/atm atm   — отдельный out-каталог
+#   ./oneir/make.sh -j 4 atm            — число параллельных задач (или JOBS=4)
 #   ./oneir/make.sh --list              — показать цели в //oneir
 #   ./oneir/make.sh --reload ...        — заново прогнать loader (build_configs)
 set -e
@@ -16,6 +17,8 @@ ROOT=$(dirname "$T")
 OUT=out/oneir
 GN=prebuilts/build-tools/linux-x86/bin/gn
 NINJA=prebuilts/build-tools/linux-x86/bin/ninja
+# Сколько ГБ RAM закладывать на одну задачу компиляции (можно переопределить)
+GB_PER_JOB=${GB_PER_JOB:-2}
 export PATH=/home/openharmony/prebuilts/python/linux-x86/current/bin:/home/openharmony/prebuilts/build-tools/common/nodejs/node-v18.20.1-linux-x64/bin:$PATH
 python3 --version
 python3 -c "import yaml" 2>/dev/null || python3 -m pip install pyyaml
@@ -29,7 +32,9 @@ while [ $# -gt 0 ]; do
     --reload) RELOAD=1; shift ;;
     --list)   LIST=1; shift ;;
     --out)    OUT=$2; shift 2 ;;
-    -h|--help) sed -n '2,13p' "$0"; exit 0 ;;
+    -j)       JOBS=$2; shift 2 ;;
+    -j*)      JOBS=${1#-j}; shift ;;
+    -h|--help) sed -n '2,14p' "$0"; exit 0 ;;
     *) break ;;
   esac
 done
@@ -47,9 +52,29 @@ esac
 # Имя для ninja — метка без "//"
 NINJA_TARGET=${LABEL#//}
 
+# --- Ресурсы: учитываем лимиты cgroup (docker --memory / --cpus), а не только хост ---
+CPUS=$(nproc)
+MEM_KB=$(awk '/MemAvailable/ {print $2}' /proc/meminfo)
+CG_LIMIT=""
+if [ -r /sys/fs/cgroup/memory.max ]; then                       # cgroup v2
+  CG_LIMIT=$(cat /sys/fs/cgroup/memory.max)
+elif [ -r /sys/fs/cgroup/memory/memory.limit_in_bytes ]; then   # cgroup v1
+  CG_LIMIT=$(cat /sys/fs/cgroup/memory/memory.limit_in_bytes)
+fi
+if [[ "$CG_LIMIT" =~ ^[0-9]+$ ]] && [ $(( CG_LIMIT / 1024 )) -lt "$MEM_KB" ]; then
+  MEM_KB=$(( CG_LIMIT / 1024 ))
+fi
+MEM_GB=$(( MEM_KB / 1024 / 1024 ))
+
+if [ -z "$JOBS" ]; then
+  JOBS=$(( MEM_GB / GB_PER_JOB ))
+  [ "$JOBS" -lt 1 ] && JOBS=1
+  [ "$JOBS" -gt "$CPUS" ] && JOBS=$CPUS
+fi
+
 # build_configs генерирует loader; общий с tests, делаем один раз (или с --reload)
 if [ ! -d out/sdk/build_configs ] || [ "$RELOAD" = 1 ]; then
-  ./build.sh --product-name oneir --no-prebuilt-sdk --skip-partlist-check \
+  nice -n 19 ./build.sh --product-name oneir --no-prebuilt-sdk --skip-partlist-check \
              --load-test-config false --build-only-load
 fi
 
@@ -76,5 +101,10 @@ if [ "$LIST" = 1 ]; then
 fi
 
 echo "==> $LABEL  (out: $OUT)"
+echo "==> ninja -j$JOBS -l$CPUS  (CPU: $CPUS, доступно RAM: ${MEM_GB} ГБ, ${GB_PER_JOB} ГБ/задачу)"
 $GN gen "$OUT" --root-target="$LABEL"
-$NINJA -w dupbuild=warn -C "$OUT" "$NINJA_TARGET"
+
+# Низкий приоритет CPU и диска — система остаётся отзывчивой во время сборки
+PRIO="nice -n 19"
+command -v ionice >/dev/null && PRIO="$PRIO ionice -c3"
+$PRIO $NINJA -w dupbuild=warn -j"$JOBS" -l"$CPUS" -C "$OUT" "$NINJA_TARGET"
