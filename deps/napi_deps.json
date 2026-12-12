@@ -24,7 +24,8 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/insight_intent/insight_intent/insightintent_napi_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/form_fwk/frameworks/js/napi/formbindingdata_napi_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/form_fwk/frameworks/js/napi/formprovider_napi_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/wantagent/ability_want_agent/wantagent_napi_module_info.json"}
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/wantagent/ability_want_agent/wantagent_napi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/wantagent/wantagent_module_info.json"}
         ]
     },{
         "name": "bundle-napi",
