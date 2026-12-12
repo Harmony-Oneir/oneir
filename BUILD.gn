@@ -1564,6 +1564,17 @@ group("wallpaper") {
   ]
 }
 
+group("image_plugins") {
+  deps = [
+    "//foundation/multimedia/image_framework/plugins/common/libs/image/libextplugin:extplugin",
+    "//foundation/multimedia/image_framework/plugins/common/libs/image/libextplugin:extpluginmetadata",
+    "//foundation/multimedia/image_framework/plugins/common/libs/image/formatagentplugin:imageformatagent",
+    "//foundation/multimedia/image_framework/plugins/common/libs/image/formatagentplugin:formatagentmetadata",
+    "//foundation/multimedia/image_framework/plugins/common/libs/image/libsvgplugin:svgplugin",
+    "//foundation/multimedia/image_framework/plugins/common/libs/image/libsvgplugin:svgpluginmetadata",
+  ]
+}
+
 
 group("minimal") {
   deps = [
@@ -1633,6 +1644,7 @@ group("hap_all") {
    ":window_manager",
    ":system_resources",
    ":wallpaper",
+   ":image_plugins",
   ]
 }
 
