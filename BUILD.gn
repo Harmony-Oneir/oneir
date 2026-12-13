@@ -1539,6 +1539,25 @@ group("ets_framework_abc") {
   ]
 }
 
+group("audio_hal") {
+  deps = [
+    "//oneir/hals/audio:hdf_audio_config($_tc)",
+    "//drivers/peripheral/audio:hdi_audio($_tc)",
+  ]
+}
+
+
+group("audio") {
+  deps = [
+    ":audio_hal",
+    "//foundation/multimedia/audio_framework/sa_profile:audio_service_sa_profile($_tc)",
+    "//foundation/multimedia/audio_framework/services/audio_service:audio_service_packages($_tc)",
+    "//foundation/multimedia/audio_framework/services/audio_policy:audio_policy_packages($_tc)",
+    "//foundation/multimedia/audio_framework/tools/ohos-audioManager:ohos-audioManager($_tc)",
+  ]
+}
+
+
 
 group("system_resources") {
   deps = [
@@ -1612,6 +1631,7 @@ group("useriam") {
     "//base/useriam/pin_auth/sa_profile:pinauth_sa_profile",
     "//drivers/peripheral/user_auth:user_auth_entry",
     "//drivers/peripheral/pin_auth:pin_auth_entry",
+    "//oneir/hdf_config/uhdf:hdf_config",
   ]
 }
 
