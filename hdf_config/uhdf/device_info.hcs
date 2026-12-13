@@ -144,5 +144,37 @@
             }
         }
 
+
+        /* Аутентификация пользователей: драйверы HDI для useriam (учётные данные и PIN). */
+        pin_auth :: host {
+            hostName = "pin_auth_host";
+            priority = 50;
+            uid = "pin_auth_host";
+            gid = ["pin_auth_host"];
+            pin_auth_device :: device {
+                device0 :: deviceNode {
+                    policy = 2;
+                    priority = 200;
+                    moduleName = "libpin_auth_driver.z.so";
+                    serviceName = "pin_auth_interface_service";
+                }
+            }
+        }
+
+        user_auth :: host {
+            hostName = "user_auth_host";
+            priority = 50;
+            uid = "user_auth_host";
+            gid = ["user_auth_host"];
+            user_auth_device :: device {
+                device0 :: deviceNode {
+                    policy = 2;
+                    priority = 200;
+                    moduleName = "libuser_auth_driver.z.so";
+                    serviceName = "user_auth_interface_service";
+                }
+            }
+        }
+
     }
 }
