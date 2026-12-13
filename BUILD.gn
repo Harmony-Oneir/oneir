@@ -1576,6 +1576,27 @@ group("image_plugins") {
 }
 
 
+group("multimodalinput") {
+  deps = [
+    "//foundation/multimodalinput/input:multimodalinput_mmi_frameworks",
+    "//foundation/multimodalinput/input:multimodalinput_mmi_service",
+    "//foundation/multimodalinput/input:uinput_inject",
+    "//foundation/multimodalinput/input:multimodalinput.rc",
+    "//foundation/multimodalinput/input:mmi_uinput.rc",
+    "//foundation/multimodalinput/input/sa_profile:multimodalinput_sa_profile",
+  ]
+}
+
+group("screenlock") {
+  deps = [
+    "//base/theme/screenlock_mgr/services:screenlock_server",
+    "//base/theme/screenlock_mgr:screenlock_cfg",
+    "//base/theme/screenlock_mgr/sa_profile:screenlock_sa_profiles",
+    "//base/theme/screenlock_mgr/interfaces/inner_api:screenlock_client",
+    "//base/theme/screenlock_mgr/frameworks/js/napi:screenlock",
+  ]
+}
+
 group("minimal") {
   deps = [
     ":atm",
@@ -1645,6 +1666,8 @@ group("hap_all") {
    ":system_resources",
    ":wallpaper",
    ":image_plugins",
+   ":multimodalinput",
+   ":screenlock",
   ]
 }
 
