@@ -773,6 +773,7 @@ group("runtime_napi") {
     "$_e/js_sys_module/process:process",
     "//foundation/communication/ipc/interfaces/kits/js/napi:rpc",
     "//base/hiviewdfx/hilog/interfaces/js/kits/napi:libhilognapi",
+    "//base/hiviewdfx/hilog/frameworks/hilog_ndk:hilog_ndk",
   ]
 }
 
