@@ -1597,6 +1597,21 @@ group("screenlock") {
   ]
 }
 
+
+group("useriam") {
+  deps = [
+    "//base/useriam/user_auth_framework/services:userauthservice",
+    "//base/useriam/user_auth_framework/frameworks/native/client:userauth_client",
+    "//base/useriam/user_auth_framework/frameworks/native/executors:userauth_executors",
+    "//base/useriam/user_auth_framework/sa_profile:userauth_sa_profile",
+    "//base/useriam/user_auth_framework/sa_profile:useriam_init_group",
+    "//base/useriam/user_auth_framework/param:param_files",
+    "//base/useriam/pin_auth/frameworks:pinauth_framework",
+    "//base/useriam/pin_auth/services:pinauthservice",
+    "//base/useriam/pin_auth/sa_profile:pinauth_sa_profile",
+  ]
+}
+
 group("minimal") {
   deps = [
     ":atm",
@@ -1668,6 +1683,7 @@ group("hap_all") {
    ":image_plugins",
    ":multimodalinput",
    ":screenlock",
+   ":useriam",
   ]
 }
 
