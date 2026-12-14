@@ -2442,5 +2442,80 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/multimedia/image_framework/plugins/common/libs/image/libjpegplugin/jpegplugin_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/third_party/dav1d/dav1d_ohos_module_info.json"}
         ]
+    },{
+        "name": "multimodalinput",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/common/property_name_mapper/mmi_property_name_mapper_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/joystick/joystick_layouts_dat_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/mouse_icon/mouse_icons_dat_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/mouse_icon/multimodalinput.config.exceptional_system_keys_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/mouse_icon/multimodalinput.config.system_hotkeys_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/mouse_icon/multimodalinput.config.system_keys_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/mouse_icon/multimodalinput.para.dac_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/mouse_icon/multimodalinput_config_ability.json_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/mouse_icon/multimodalinput_config_exclude.json_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/mouse_icon/multimodalinput_config_white.json_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/multimodal_input_plugins_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/pointer_motion_acceleration_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/etc/special_input_device_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/frameworks/native/input/oh_input_manager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/frameworks/proxy/libmmi-client_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/mmi_uinput.rc_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/multimodalinput.rc_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/service/joystick/mmi_joystick_event_normalization_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/service/libcursor_drawing_adapter_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/service/libmmi-server-common_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/service/libmmi-server_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/service/mmi_device_config.ini_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/service/mmi_rust_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/service/mouse_event_normalize/mmi_mouse_event_normalizer_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/service/touch_event_normalize/mmi_touch_gesture_manager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/service/window_manager/mmi_touch_drawing_handler_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/tools/inject_event/uinput_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/uinput_inject_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/util/libmmi-util_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/util/mmi_rust_key_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/libinput/libinput-third-mmi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/input/v1_0/libinput_proxy_1.0_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/graphic/graphic_2d/rosen/modules/render_service_base/proxy/librender_service_proxy_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/libevdev/libevdev_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/mtdev/libmtdev-third-mmi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/util/screen_capture/libmmi-screen_capture_module_info.json"}
+        ]
+    },{
+        "name": "screenlock",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/base/theme/screenlock_mgr/frameworks/js/napi/screenlock_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/theme/screenlock_mgr/interfaces/inner_api/screenlock_client_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/theme/screenlock_mgr/screenlock_cfg_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/theme/screenlock_mgr/services/screenlock_server_module_info.json"},
+            {"type": "file", "src": "oneir/profile/foundation.json", "dst": "system/profile/foundation.json", "mode": "0644"}
+        ]
+    },{
+        "name": "useriam",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/base/useriam/pin_auth/frameworks/pinauth_framework_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/useriam/pin_auth/services/pinauthservice_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/useriam/user_auth_framework/frameworks/js/napi/user_auth/userauth_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/useriam/user_auth_framework/frameworks/native/client/userauth_client_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/useriam/user_auth_framework/frameworks/native/executors/userauth_executors_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/useriam/user_auth_framework/param/useriam.para.dac_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/useriam/user_auth_framework/param/useriam.para_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/useriam/user_auth_framework/sa_profile/useriam.init_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/useriam/user_auth_framework/services/userauthservice_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/pin_auth/v3_0/libpin_auth_proxy_3.0_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/user_auth/v4_1/libuser_auth_proxy_4.1_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/user_auth/v4_0/libuser_auth_proxy_4.0_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/oneir/hdf_config/uhdf/hdf_default.hcb_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/oneir/hdf_config/uhdf/hdf_devhost.cfg_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/user_auth/v4_0/libuser_auth_stub_4.0_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/user_auth/v4_1/libuser_auth_stub_4.1_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/pin_auth/v3_0/libpin_auth_stub_3.0_module_info.json"},
+            {"type": "file", "src": "out/oneir/hdf/drivers_peripheral_pin_auth/libpin_auth_driver.z.so", "dst": "vendor/lib64/libpin_auth_driver.z.so" },
+            {"type": "file", "src": "out/oneir/hdf/drivers_peripheral_pin_auth/libpin_auth_interface_service_3.0.z.so", "dst": "vendor/lib64/libpin_auth_interface_service_3.0.z.so" },
+            {"type": "file", "src": "out/oneir/hdf/drivers_peripheral_user_auth/libuser_auth_driver.z.so", "dst": "vendor/lib64/libuser_auth_driver.z.so" },
+            {"type": "file", "src": "out/oneir/hdf/drivers_peripheral_user_auth/libuser_auth_interface_service_4.1.z.so", "dst": "vendor/lib64/libuser_auth_interface_service_4.1.z.so" },
+            {"type": "file", "src": "oneir/profile/useriam.json", "dst": "system/profile/useriam.json", "mode": "0644"}
+        ]
     }
 ]
