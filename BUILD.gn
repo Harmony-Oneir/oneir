@@ -1554,6 +1554,9 @@ group("audio") {
     "//foundation/multimedia/audio_framework/services/audio_service:audio_service_packages($_tc)",
     "//foundation/multimedia/audio_framework/services/audio_policy:audio_policy_packages($_tc)",
     "//foundation/multimedia/audio_framework/tools/ohos-audioManager:ohos-audioManager($_tc)",
+    "//drivers/interface/distributed_audio/audio/v1_0:libdaudio_proxy_1.0($_tc)",
+    "//oneir/hdf_config/uhdf:hdf_config",
+    "//oneir/tests/audio:audio_probe($_tc)",
   ]
 }
 
