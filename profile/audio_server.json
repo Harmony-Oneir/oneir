@@ -1,0 +1,29 @@
+{
+    "process": "audio_server",
+    "systemability": [
+        {
+            "name": 3001,
+            "libpath": "libaudio_service.z.so",
+            "run-on-create": true,
+            "distributed": false,
+            "dump_level": 1,
+            "min_hdi_proxy_version": [
+                "libaudio_proxy_6.1.z.so",
+                "libeffect_proxy_1.0.z.so",
+                "libdaudio_proxy_1.0.z.so"
+            ]
+        },
+        {
+            "name": 3009,
+            "libpath": "libaudio_policy_service.z.so",
+            "run-on-create": true,
+            "distributed": false,
+            "dump_level": 1,
+            "min_hdi_proxy_version": [
+                "libaudio_proxy_6.1.z.so",
+                "libeffect_proxy_1.0.z.so",
+                "libdaudio_proxy_1.0.z.so"
+            ]
+        }
+    ]
+}
