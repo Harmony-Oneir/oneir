@@ -2480,6 +2480,7 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/graphic/graphic_2d/rosen/modules/render_service_base/proxy/librender_service_proxy_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/third_party/libevdev/libevdev_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/third_party/mtdev/libmtdev-third-mmi_module_info.json"},
+            {"type": "file", "src": "foundation/multimodalinput/input/sa_profile/3101.json", "dst": "system/profile/multimodalinput.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/util/screen_capture/libmmi-screen_capture_module_info.json"}
         ]
     },{
