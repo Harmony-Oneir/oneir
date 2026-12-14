@@ -2515,6 +2515,12 @@
             {"type": "file", "src": "out/oneir/hdf/drivers_peripheral_pin_auth/libpin_auth_interface_service_3.0.z.so", "dst": "vendor/lib64/libpin_auth_interface_service_3.0.z.so" },
             {"type": "file", "src": "out/oneir/hdf/drivers_peripheral_user_auth/libuser_auth_driver.z.so", "dst": "vendor/lib64/libuser_auth_driver.z.so" },
             {"type": "file", "src": "out/oneir/hdf/drivers_peripheral_user_auth/libuser_auth_interface_service_4.1.z.so", "dst": "vendor/lib64/libuser_auth_interface_service_4.1.z.so" },
+            { "type": "module_info", "path": "out/oneir/obj/drivers/interface/user_auth/v4_0/libuser_auth_proxy_4.0_module_info.json" },
+            { "type": "module_info", "path": "out/oneir/obj/drivers/interface/user_auth/v4_0/libuser_auth_stub_4.0_module_info.json" },
+            { "type": "module_info", "path": "out/oneir/obj/drivers/interface/user_auth/v4_1/libuser_auth_proxy_4.1_module_info.json" },
+            { "type": "module_info", "path": "out/oneir/obj/drivers/interface/user_auth/v4_1/libuser_auth_stub_4.1_module_info.json" },
+            { "type": "module_info", "path": "out/oneir/obj/drivers/interface/pin_auth/v3_0/libpin_auth_proxy_3.0_module_info.json" },
+            { "type": "module_info", "path": "out/oneir/obj/drivers/interface/pin_auth/v3_0/libpin_auth_stub_3.0_module_info.json" },
             {"type": "file", "src": "oneir/profile/useriam.json", "dst": "system/profile/useriam.json", "mode": "0644"}
         ]
     }
