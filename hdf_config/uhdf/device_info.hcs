@@ -176,7 +176,7 @@
             }
         }
 
-            /* Аудио: HAL на ALSA (drivers_peripheral_audio, alsa_lib). Нужен audio_server (HDI audio 6.1).
+        /* Аудио: HAL на ALSA (drivers_peripheral_audio, alsa_lib). Нужен audio_server (HDI audio 6.1).
            Имя хоста audio_host обязательно: его стартует/останавливает audio_server.cfg. */
         audio :: host {
             hostName = "audio_host";
@@ -188,6 +188,22 @@
                     priority = 100;
                     moduleName = "libaudio_primary_driver.z.so";
                     serviceName = "audio_manager_service";
+                }
+            }
+        }
+
+        power :: host {
+            hostName = "power_host";
+            priority = 50;
+            uid = "power_host";
+            gid = ["power_host", "system", "log"];
+            caps = ["BLOCK_SUSPEND"];
+            power_device :: device {
+                device0 :: deviceNode {
+                    policy = 2;
+                    priority = 100;
+                    moduleName = "libpower_driver.z.so";
+                    serviceName = "power_interface_service";
                 }
             }
         }
