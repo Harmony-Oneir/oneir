@@ -1543,6 +1543,8 @@ group("audio_hal") {
   deps = [
     "//oneir/hals/audio:hdf_audio_config($_tc)",
     "//drivers/peripheral/audio:hdi_audio($_tc)",
+    "//third_party/alsa-lib/src/conf:alsa-lib-prebuilt-all($_tc)",
+    "//third_party/alsa-utils:amixer($_tc)",
   ]
 }
 
@@ -1638,6 +1640,66 @@ group("useriam") {
   ]
 }
 
+
+
+
+# PowerManagerService (SA 3301, процесс powermgr через sa_main) + HDI питания
+group("powermgr") {
+  deps = [
+    # --- служба SA 3301 ---
+    "//base/powermgr/power_manager/services:service",                # libpowermgrservice.z.so + power_service_config + powermgr_stub
+    "//base/powermgr/power_manager/sa_profile:powermgr_sa_profile",  # 3301.json -> /system/profile/powermgr.json
+    "//base/powermgr/power_manager/etc/init:powermgr_cfg",           # /system/etc/init/powermgr.cfg
+    "//base/powermgr/power_manager/etc/para:powermgr_para",
+    "//base/powermgr/power_manager/etc/para:powermgr_para_dac",
+    "//base/powermgr/power_manager/interfaces/inner_api:powermgr_client",
+
+    # --- утилиты из base_group (setting нужен для DataShare-настроек) ---
+    "//base/powermgr/power_manager/utils/ability:power_ability",
+    "//base/powermgr/power_manager/utils/hookmgr:power_hookmgr",
+    "//base/powermgr/power_manager/utils/param:power_sysparam",
+    "//base/powermgr/power_manager/utils/permission:power_permission",
+    "//base/powermgr/power_manager/utils/setting:power_setting",
+    "//base/powermgr/power_manager/utils/shell:power-shell",         # power-shell для отладки
+
+    # --- HDI питания (power_host) ---
+    "//drivers/peripheral/power:power_entry",                        # libpower_driver + libpower_interface_service_1.3
+    "//drivers/peripheral/power/etc/para:power_para",
+    "//drivers/peripheral/power/etc/para:power_para_dac",
+    "//drivers/interface/power/v1_3:libpower_proxy_1.3",             # в 3301.json min_hdi_proxy_version
+    "//oneir/hdf_config/uhdf:hdf_config",
+  ]
+}
+
+# DisplayPowerManagerService (SA 3308). Работает в том же процессе powermgr, что и PMS 3301
+group("displaymgr") {
+  deps = [
+    "//base/powermgr/display_manager/state_manager/service:displaymgrservice",          # libdisplaymgrservice.z.so (+ brightness_manager, static)
+    "//base/powermgr/display_manager/state_manager/sa_profile:displaymgr_sa_profile",   # 3308.json
+    "//base/powermgr/display_manager/state_manager/service/etc:param_files",            # display.para, display.para.dac
+    "//base/powermgr/display_manager/state_manager/interfaces/inner_api:displaymgr",    # клиент libdisplaymgr.z.so (уже есть в образе, пусть будет)
+  ]
+}
+
+
+
+
+
+
+# UIService ArkUI (SA 7001, процесс ui_service через sa_main)
+group("ui_service") {
+  deps = [
+    "//foundation/arkui/ace_engine/adapter/ohos/services/uiservice:uiservice",       # libuiservice.z.so
+    "//foundation/arkui/ace_engine/adapter/ohos/sa_profile:ace_sa_profile",          # 7001.json -> /system/profile/ui_service.json
+    "//foundation/arkui/ace_engine/adapter/ohos/services/uiservice:ui_service.cfg",  # /system/etc/init/ui_service.cfg
+  ]
+}
+
+
+
+#######
+
+
 group("minimal") {
   deps = [
     ":atm",
@@ -1684,7 +1746,8 @@ group("graphics") {
 
 group("services") {
   deps = [
-   ":time_service" 
+   ":time_service",
+   ":powermgr", 
   ]
 }
 
@@ -1710,6 +1773,8 @@ group("hap_all") {
    ":multimodalinput",
    ":screenlock",
    ":useriam",
+   ":ui_service",
+   
   ]
 }
 
