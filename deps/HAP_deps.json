@@ -2524,5 +2524,12 @@
             { "type": "module_info", "src": "out/oneir/obj/drivers/interface/pin_auth/v3_0/libpin_auth_stub_3.0_module_info.json" },
             {"type": "file", "src": "oneir/profile/useriam.json", "dst": "system/profile/useriam.json", "mode": "0644"}
         ]
+    }, {
+        "name": "ui_service",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/services/uiservice/uiservice_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/services/uiservice/ui_service.cfg_module_info.json"},
+            {"type": "file", "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/sa_profile/profiles/7001.json", "dst": "system/profile/ui_service.json", "mode": "0644"}
+        ]
     }
 ]
