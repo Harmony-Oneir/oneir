@@ -270,7 +270,11 @@
       "values":[
           {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/qos_manager/frameworks/concurrent_task_client/concurrent_task_client_module_info.json"},
           {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/qos_manager/services/concurrentsvc_module_info.json"},
-          {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/qos_manager/qos/qos_module_info.json"}
+          {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/qos_manager/qos/qos_module_info.json"},
+          {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/qos_manager/etc/init/concurrent_task_service.cfg_module_info.json"},
+          {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/qos_manager/etc/param/ffrt.para_module_info.json"},
+          {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/qos_manager/etc/param/ffrt.para.dac_module_info.json"},
+          {"type": "file", "src": "out/oneir/obj/foundation/resourceschedule/qos_manager/sa_profile/profiles/1912.json", "dst": "system/profile/concurrent_task_service.json", "mode": "0644"}
       ]
    },
    {
