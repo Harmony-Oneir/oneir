@@ -148,6 +148,7 @@
             {"type": "module_info", "src": "out/oneir/obj/arkcompiler/runtime_core/static_core/libarkfile/libarktsfile_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/arkcompiler/runtime_core/static_core/compiler/libarktscompiler_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/arkcompiler/runtime_core/static_core/libziparchive/libarktsziparchive_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/hiviewdfx/hilog/frameworks/hilog_ndk/hilog_ndk_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/communication/ipc/interfaces/kits/js/napi/rpc_module_info.json"}
         ]
     },{
@@ -364,7 +365,10 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/uri_permission/uripermissionmanager_napi_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/native/ability/native/service_extension_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/js/napi/extension_ability/extensionability_napi_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/native/ability/native/service_extension_module_module_info.json"}
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/native/ability/native/service_extension_module_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/frameworks/native/ability/native/service_extension_module_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/data_share/interfaces/inner_api/datashare_ext_ability_module_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/data_share/frameworks/js/napi/datashare_ext_ability_context/datashareextensionabilitycontext_napi_module_info.json"}
         ]
     }
 ]
