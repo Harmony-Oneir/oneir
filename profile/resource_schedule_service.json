@@ -1,0 +1,22 @@
+{
+    "process": "resource_schedule_service",
+    "systemability": [
+        {
+            "name": 1901,
+            "libpath": "libresschedsvc.z.so",
+            "run-on-create": true,
+            "distributed": false,
+            "dump_level": 1,
+            "min_hdi_proxy_version": []
+        },
+        {
+            "name": 1903,
+            "libpath": "libbgtaskmgr_service.z.so",
+            "run-on-create": true,
+            "distributed": false,
+            "dump_level": 1,
+            "min_hdi_proxy_version": [],
+            "extension": ["backup", "restore"]
+        }
+    ]
+}
