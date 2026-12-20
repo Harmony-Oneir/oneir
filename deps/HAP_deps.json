@@ -2554,5 +2554,13 @@
             {"type": "module_info", "src": "out/oneir/obj/drivers/peripheral/huks/hdi_service/libhuks_hdi_service_1.2_module_info.json"},
             {"type": "file", "src": "out/oneir/obj/base/security/huks/services/huks_standard/huks_service/main/os_dependency/sa/sa_profile/profiles/3510.json", "dst": "system/profile/huks_service.json", "mode": "0644"}
         ]
+    },   {
+        "name": "form_manager",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/form_fwk/libfms_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/form_fwk/services/common/libform_common_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/form_fwk/form_config_module_info.json"},
+            {"type": "file", "src": "oneir/profile/foundation.json", "dst": "system/profile/foundation.json", "mode": "0644"}
+        ]
     }
 ]
