@@ -929,6 +929,7 @@ group("misc_napi") {
 group("ability_runtime_ext") {
   _a = "//foundation/ability/ability_runtime/frameworks"
   _n = "$_a/js/napi"
+  _ds = "//foundation/distributeddatamgr/data_share"
   deps = [
     "$_a/native/ability/native:service_extension_module",
     "$_n/app/ability_stage_context:abilitystagecontext_napi",
@@ -940,6 +941,8 @@ group("ability_runtime_ext") {
     "$_n/app/ability_stage:abilitystage_napi",
     "$_n/service_extension_ability:serviceextensionability_napi",
     "$_n/extension_ability:extensionability_napi",
+    "$_ds/interfaces/inner_api:datashare_ext_ability_module",
+    "$_ds/frameworks/js/napi/datashare_ext_ability_context:datashareextensionabilitycontext_napi",
   ]
 }
 
@@ -1697,6 +1700,157 @@ group("ui_service") {
 
 
 
+# Input Method Framework (SA 3703, процесс inputmethod_service через sa_main)
+group("imf") {
+  deps = [
+    "//base/inputmethod/imf/services:inputmethod_service",                    # libinputmethod_service.z.so
+    "//base/inputmethod/imf/profile:inputmethod_inputmethod_sa_profiles",     # 3703.json -> /system/profile/inputmethod_service.json
+    "//base/inputmethod/imf/etc/init:inputmethodservice.cfg",                 # /system/etc/init/inputmethodservice.cfg
+    "//base/inputmethod/imf/etc/para:inputmethod.para",
+    "//base/inputmethod/imf/etc/para:inputmethod.para.dac",
+  ]
+}
+
+
+# HUKS — служба ключей (SA 3510, процесс huks_service через sa_main).
+# Без неё accountmgr при старте дважды по 1,2 с ждёт SA 3510 (+2,4 с к регистрации SA 200),
+# и BMS может не дождаться accountmgr и потерять пользователя 100 (AMS зависает при загрузке)
+group("huks") {
+  deps = [
+    "//base/security/huks/services/huks_standard:huks_service",                         # libhuks_service.z.so + huks_service.cfg
+    "//base/security/huks/services/huks_standard/huks_service/main/os_dependency/sa/sa_profile:huks_sa_profile",  # 3510.json -> /system/profile/huks_service.json
+    "//base/security/huks/services/huks_standard/huks_engine/main/core:huks_engine_core_standard",                # программное ядро HUKS
+    "//base/security/huks/services/huks_standard/huks_service/main:hks_compatibility_bin",                        # его вызывает huks_service.cfg (exec в post-fs-data)
+    "//base/security/huks/etc:param_files",                                             # huks.para, huks.para.dac
+    "//drivers/peripheral/huks/hdi_service:libhuks_hdi_service_1.2",
+  ]
+}
+
+
+
+# Distributed Data Management Service — KV и др. (SA 1301, процесс distributeddata через sa_main).
+# Без неё netmanager (и другие) по 1,2 с ждут SA 1301 при загрузке
+group("distributeddata") {
+  _p = "//foundation/distributeddatamgr/datamgr_service"
+  deps = [
+    "$_p/services/distributeddataservice/app:distributeddataservice",           # libdistributeddataservice.z.so (SA 1301)
+    "$_p/services/distributeddataservice/app:distributeddata_profile",          # 1301.json -> /system/profile/distributeddata.json
+    "$_p/services/distributeddataservice/app:distributed_data.cfg",             # /system/etc/init/distributed_data.cfg
+    "$_p/services/distributeddataservice/framework:distributeddatasvcfwk",      # libdistributeddatasvcfwk.z.so
+    "$_p/services/distributeddataservice/service:distributeddatasvc",           # libdistributeddatasvc.z.so (kvdb, rdb, object, data_share...)
+    "$_p/services/distributeddataservice/service/clone:distributeddata_clone",  # libdistributeddata_clone.z.so
+    "$_p/conf:default_conf",                                                    # /system/etc/distributeddata/conf/config.json
+  ]
+}
+
+
+
+# DeviceManager (SA 4802, процесс device_manager) + DSoftBus (SA 4700, процесс softbus_server).
+# KV-служба (SA 1301) при старте до 25 с ждёт от DeviceManager идентификатор устройства,
+# а DeviceManager получает его у softbus
+group("device_manager") {
+  _dm = "//foundation/distributedhardware/device_manager"
+  _sb = "//foundation/communication/dsoftbus"
+  deps = [
+    # --- DeviceManager (SA 4802) ---
+    "$_dm/services/service:devicemanagerservice",                 # libdevicemanagerservice.z.so
+    "$_dm/services/implementation:devicemanagerserviceimpl",      # libdevicemanagerserviceimpl.z.so
+    "$_dm/services/softbuscache:dmdevicecache",                   # libdmdevicecache.z.so
+    "$_dm/sa_profile:dm_sa_profile",                              # 4802.json -> /system/profile/device_manager.json
+    "$_dm/sa_profile:device_manager.cfg",                         # /system/etc/init/device_manager.cfg
+    "$_dm/services/etc:ohos.para.dac",
+    "$_dm/permission:dm_permission_json",
+
+    # --- DSoftBus (SA 4700) ---
+    "$_sb/core:softbus_server",                                   # libsoftbus_server.z.so + softbus_server.cfg + permission json
+    "$_sb/core/frame/standard/sa_profile:softbus_sa_profile",     # 4700.json -> /system/profile/softbus_server.json
+  ]
+}
+
+
+
+# DSoftBus (SA 4700, процесс softbus_server через sa_main).
+# Нужен DeviceManager: идентификатор локального устройства тот берёт у softbus (GetLocalNodeDeviceInfo)
+group("dsoftbus") {
+  _sb = "//foundation/communication/dsoftbus"
+  deps = [
+    "$_sb/core:softbus_server",                               # libsoftbus_server.z.so + softbus_server.cfg + permission json
+    "$_sb/core/frame/standard/sa_profile:softbus_sa_profile", # 4700.json -> /system/profile/softbus_server.json
+  ]
+}
+
+group("form_manager") {
+  _fms = "//foundation/ability/form_fwk"
+  deps = [
+    "$_fms:libfms",
+    "$_fms/sa_profile:form_sa_profile",
+  ]
+}
+
+
+
+group("notification") {
+  _ans = "//base/notification/distributed_notification_service"
+  deps = [
+    "$_ans/services/ans:ans_targets",
+    "$_ans/sa_profile:ans_sa_profile",
+  ]
+}
+
+
+group("memmgr") {
+  _mm = "//foundation/resourceschedule/memmgr"
+  deps = [
+    "$_mm/services/memmgrservice:memmgrservice",
+    "$_mm/services/memmgrservice:memmgrservice_init",
+    "$_mm/sa_profile:memmgr_sa_profile",
+    "$_mm/profile:memmgr_config",
+    "$_mm/profile:memmgr.para",
+    "$_mm/profile:memmgr.para.dac",
+  ]
+}
+
+
+
+group("bgtaskmgr") {
+  _bg = "//foundation/resourceschedule/background_task_mgr"
+  deps = [
+    "$_bg/services:bgtaskmgr_service",
+    "$_bg/sa_profile:bgtaskmgr_sa_profile",
+    "//foundation/resourceschedule/resource_schedule_service/ressched/etc/init:resource_schedule_service.cfg",
+  ]
+}
+
+
+group("ressched") {
+  _rs = "//foundation/resourceschedule/resource_schedule_service/ressched"
+  _rse = "//foundation/resourceschedule/resource_schedule_service/ressched_executor"
+  deps = [
+    "$_rs/services:resschedsvc",
+    "$_rs/sa_profile:ressched_sa_profile",
+    "$_rs/etc/init:resource_schedule_service.cfg",
+    "$_rs/profile:ressched_plugin_config",
+    "$_rs/plugins/cgroup_sched_plugin/framework:cgroup_sched",
+    "$_rs/plugins/cgroup_sched_plugin/framework/process_group:libprocess_group",
+    "$_rs/plugins/cgroup_sched_plugin/profiles:process_group_config",
+    "$_rse/services:resschedexesvc",
+    "$_rse/sa_profile:resschedexe_sa_profile",
+    "$_rse/etc/init:resource_schedule_executor.cfg",
+  ]
+}
+
+
+group("disk_manager") {
+  _dk = "//foundation/filemanagement/disk_manager"
+  deps = [
+    "$_dk/services/disk_manager:disk_manager_server",
+    "$_dk/sa_profile:disk_manager_sa_profile",
+    "$_dk/sa_profile:disk_manager_cfg",
+    "$_dk/etc:disk_manager_disk_config",
+  ]
+}
+
+
 #######
 
 
@@ -1747,7 +1901,15 @@ group("graphics") {
 group("services") {
   deps = [
    ":time_service",
-   ":powermgr", 
+   ":powermgr",
+   ":distributeddata",
+   ":device_manager",
+   ":dsoftbus",
+   ":notification",
+   ":memmgr",
+   ":bgtaskmgr",
+   ":ressched",
+   ":disk_manager",
   ]
 }
 
@@ -1774,7 +1936,9 @@ group("hap_all") {
    ":screenlock",
    ":useriam",
    ":ui_service",
-   
+   ":imf",
+   ":huks",
+   ":form_manager",  
   ]
 }
 
