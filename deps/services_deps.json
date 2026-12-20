@@ -163,5 +163,174 @@
             {"type": "file", "src": "oneir/rootfs/vendor/etc/init/oneir_audio.cfg", "dst": "vendor/etc/init/oneir_audio.cfg", "mode": "0644"},
             {"type": "file", "src": "oneir/profile/audio_server.json", "dst": "system/profile/audio_server.json", "mode": "0644"}
         ]
+    },{
+        "name": "powermgr",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/services/powermgrservice_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/interfaces/inner_api/powermgr_client_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/utils/ability/power_ability_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/utils/hookmgr/power_hookmgr_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/utils/param/power_sysparam_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/utils/permission/power_permission_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/utils/setting/power_setting_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/utils/ffrt/power_ffrt_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/utils/vibrator/power_vibrator_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/utils/appmgr/power_appmgr_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/utils/shell/power-shell_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/services/native/profile/power_suspend_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/services/native/profile/power_wakeup_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/services/native/profile/power_mode_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/services/native/profile/power_vibrator_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/etc/para/powermgr_para_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/etc/para/powermgr_para_dac_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/power_manager/etc/init/powermgr_cfg_module_info.json"},
+            {"type": "file", "src": "oneir/profile/powermgr.json", "dst": "system/profile/powermgr.json", "mode": "0644"},
+
+            {"type": "module_info", "src": "out/oneir/obj/drivers/peripheral/power/interfaces/hdi_service/libpower_driver_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/peripheral/power/interfaces/hdi_service/libpower_interface_service_1.3_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/peripheral/power/etc/para/power_para_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/peripheral/power/etc/para/power_para_dac_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/power/v1_2/libpower_proxy_1.2_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/power/v1_2/libpower_stub_1.2_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/power/v1_3/libpower_proxy_1.3_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/power/v1_3/libpower_stub_1.3_module_info.json"},
+
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_base/want_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/hiviewdfx/hisysevent/interfaces/native/innerkits/hisysevent/libhisysevent_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/hdf_core/adapter/uhdf2/hdi/libhdi_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/sensors/sensor/frameworks/native/sensor_interface_native_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/sensors/sensor/frameworks/native/libsensor_client_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/sensors/sensor/utils/ipc/libsensor_ipc_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/sensors/sensor/utils/common/libsensor_utils_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/sensors/miscdevice/frameworks/native/vibrator/vibrator_interface_native_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/sensors/miscdevice/frameworks/native/vibrator/libvibrator_native_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/sensors/miscdevice/utils/common/libmiscdevice_utils_module_info.json"}
+        ]
+    },{
+        "name": "displaymgr",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/display_manager/state_manager/service/displaymgrservice_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/display_manager/state_manager/interfaces/inner_api/displaymgr_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/display_manager/state_manager/service/etc/display.para_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/display_manager/state_manager/service/etc/display.para.dac_module_info.json"}
+        ]
+    },{
+        "name": "distributeddata",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/datamgr_service/services/distributeddataservice/app/distributeddataservice_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/datamgr_service/services/distributeddataservice/framework/distributeddatasvcfwk_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/datamgr_service/services/distributeddataservice/service/distributeddatasvc_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/datamgr_service/services/distributeddataservice/service/clone/distributeddata_clone_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/datamgr_service/services/distributeddataservice/app/distributed_data.cfg_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/datamgr_service/conf/default_conf_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/dataclassification/interfaces/inner_api/datatransmitmgr/data_transit_mgr_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/dmsfwk/interfaces/innerkits/distributed_event/distributed_sdk_module_info.json"},
+            {"type": "file", "src": "out/oneir/obj/foundation/distributeddatamgr/datamgr_service/services/distributeddataservice/app/profiles/1301.json", "dst": "system/profile/distributeddata.json", "mode": "0644"}
+        ]
+    }, {
+        "name": "device_manager",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributedhardware/device_manager/services/service/devicemanagerservice_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributedhardware/device_manager/services/implementation/devicemanagerserviceimpl_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributedhardware/device_manager/services/softbuscache/dmdevicecache_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributedhardware/device_manager/commondependency/devicemanagerdependency_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributedhardware/device_manager/radar/devicemanagerradar_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributedhardware/device_manager/utils/devicemanagerutils_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributedhardware/device_manager/sa_profile/device_manager.cfg_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributedhardware/device_manager/services/etc/ohos.para.dac_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributedhardware/device_manager/permission/dm_permission_json_module_info.json"},
+            {"type": "file", "src": "out/oneir/obj/foundation/distributedhardware/device_manager/sa_profile/profiles/4802.json", "dst": "system/profile/device_manager.json", "mode": "0644"},
+
+            {"type": "module_info", "src": "out/oneir/obj/base/security/device_auth/services/deviceauth_sdk_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/deviceprofile/device_info_manager/common/distributed_device_profile_common_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/deviceprofile/device_info_manager/interfaces/innerkits/core/distributed_device_profile_sdk_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/deviceprofile/device_info_manager/radar/device_profile_radar_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/mbedtls/mbedtls_shared_module_info.json"},
+
+            {"type": "module_info", "src": "out/oneir/obj/foundation/communication/dsoftbus/core/frame/softbus_server_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/communication/dsoftbus/dfx/dumper/legacy/softbus_dfx_dump_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/communication/dsoftbus/core/connection/wifi_direct_cpp/wifi_direct_module_info.json"},
+            {"type": "file", "src": "foundation/communication/dsoftbus/core/frame/standard/init/src/softbus_server_musl.cfg", "dst": "system/etc/init/softbus_server_musl.cfg", "mode": "0644"},
+            {"type": "file", "src": "foundation/communication/dsoftbus/core/common/security/permission/softbus_trans_permission.json", "dst": "system/etc/communication/softbus/softbus_trans_permission.json", "mode": "0644"},
+            {"type": "file", "src": "foundation/communication/dsoftbus/core/common/security/permission/softbus_lnn_permission.json", "dst": "system/etc/communication/softbus/softbus_lnn_permission.json", "mode": "0644"},
+            {"type": "file", "src": "foundation/communication/dsoftbus/core/common/security/permission/softbus_rpc_sa_permission.json", "dst": "system/etc/communication/softbus/softbus_rpc_sa_permission.json", "mode": "0644"},
+            {"type": "file", "src": "out/oneir/obj/foundation/communication/dsoftbus/core/frame/standard/sa_profile/profiles/4700.json", "dst": "system/profile/softbus_server.json", "mode": "0644"}
+        ]
+    }, {
+        "name": "dsoftbus",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/communication/dsoftbus/core/frame/softbus_server_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/communication/dsoftbus/dfx/dumper/legacy/softbus_dfx_dump_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/communication/dsoftbus/core/connection/wifi_direct_cpp/wifi_direct_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/device_auth/services/deviceauth_sdk_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/deviceprofile/device_info_manager/common/distributed_device_profile_common_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/deviceprofile/device_info_manager/interfaces/innerkits/core/distributed_device_profile_sdk_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/deviceprofile/device_info_manager/radar/device_profile_radar_module_info.json"},
+            {"type": "file", "src": "foundation/communication/dsoftbus/core/frame/standard/init/src/softbus_server_musl.cfg", "dst": "system/etc/init/softbus_server_musl.cfg", "mode": "0644"},
+            {"type": "file", "src": "foundation/communication/dsoftbus/core/common/security/permission/softbus_trans_permission.json", "dst": "system/etc/communication/softbus/softbus_trans_permission.json", "mode": "0644"},
+            {"type": "file", "src": "foundation/communication/dsoftbus/core/common/security/permission/softbus_lnn_permission.json", "dst": "system/etc/communication/softbus/softbus_lnn_permission.json", "mode": "0644"},
+            {"type": "file", "src": "foundation/communication/dsoftbus/core/common/security/permission/softbus_rpc_sa_permission.json", "dst": "system/etc/communication/softbus/softbus_rpc_sa_permission.json", "mode": "0644"},
+            {"type": "file", "src": "out/oneir/obj/foundation/communication/dsoftbus/core/frame/standard/sa_profile/profiles/4700.json", "dst": "system/profile/softbus_server.json", "mode": "0644"}
+        ]
+    }, {
+        "name": "notification",
+        "values": [
+        {"type": "module_info", "src": "out/oneir/obj/base/notification/distributed_notification_service/services/ans/libans_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/base/notification/distributed_notification_service/services/ans/libans_dynamic_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/base/notification/distributed_notification_service/services/infrastructure/ans_base_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/base/notification/distributed_notification_service/services/distributed/libans_distributed_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/base/notification/distributed_notification_service/services/ans/ans.para_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/base/notification/distributed_notification_service/services/ans/ans.para.dac_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/base/notification/distributed_notification_service/services/ans/external.json_module_info.json"},
+        {"type": "file", "src": "oneir/profile/foundation.json", "dst": "system/profile/foundation.json", "mode": "0644"}
+        ]
+    },{
+        "name": "memmgr",
+        "values": [
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/memmgr/services/memmgrservice/memmgrservice_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/memmgr/services/memmgrservice/memmgrservice_init_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/memmgr/profile/memmgr_config_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/memmgr/profile/memmgr.para_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/memmgr/profile/memmgr.para.dac_module_info.json"},
+        {"type": "file", "src": "out/oneir/obj/foundation/resourceschedule/memmgr/sa_profile/profiles/1909.json", "dst": "system/profile/memmgrservice.json", "mode": "0644"}
+        ]
+    }, {
+        "name": "bgtaskmgr",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/background_task_mgr/services/bgtaskmgr_service_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched/services/resschedsvc_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched/common/ressched_common_utils_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched_executor/interfaces/innerkits/ressched_executor_client/resschedexe_client_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/request/request/frameworks/native/request/request_native_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched/etc/init/resource_schedule_service.cfg_module_info.json"},
+            {"type": "file", "src": "out/oneir/obj/foundation/resourceschedule/background_task_mgr/sa_profile/profiles/1903.json", "dst": "system/profile/resource_schedule_service.json", "mode": "0644"}
+        
+        ]
+    }, {
+        "name": "ressched",
+        "values": [
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched/services/resschedsvc_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched/common/ressched_common_utils_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched_executor/interfaces/innerkits/ressched_executor_client/resschedexe_client_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/base/request/request/frameworks/native/request/request_native_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched/etc/init/resource_schedule_service.cfg_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched/profile/ressched_plugin_config_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched/plugins/cgroup_sched_plugin/framework/cgroup_sched_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched/plugins/cgroup_sched_plugin/framework/process_group/libprocess_group_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched/plugins/cgroup_sched_plugin/profiles/process_group_config_module_info.json"},
+        {"type": "file", "src": "oneir/rootfs/vendor/etc/ressched/res_sched_plugin_switch.xml", "dst": "vendor/etc/ressched/res_sched_plugin_switch.xml", "mode": "0644"},
+        {"type": "file", "src": "oneir/profile/resource_schedule_service.json", "dst": "system/profile/resource_schedule_service.json", "mode": "0644"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched_executor/services/resschedexesvc_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched_executor/etc/init/resource_schedule_executor.cfg_module_info.json"},
+        {"type": "file", "src": "out/oneir/obj/foundation/resourceschedule/resource_schedule_service/ressched_executor/sa_profile/profiles/1918.json", "dst": "system/profile/resource_schedule_executor.json", "mode": "0644"}
+        ]
+    },{
+        "name": "disk_manager",
+        "values": [
+        {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/disk_manager/services/disk_manager/disk_manager_server_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/disk_manager/sa_profile/disk_manager_cfg_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/disk_manager/etc/disk_manager_disk_config_module_info.json"},
+        {"type": "file", "src": "out/oneir/obj/foundation/filemanagement/disk_manager/sa_profile/profiles/8640.json", "dst": "system/profile/disk_manager.json", "mode": "0644"}
+        ]
     }
 ]
