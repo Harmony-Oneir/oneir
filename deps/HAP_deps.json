@@ -1883,7 +1883,12 @@
         "values":[
             {"type": "file", "src": "oneir/hap-builder/out/entry-default-signed.hap", "dst": "/system/app/com.ohos.settingsdata/SettingsData.hap", "mode": "0644"}
         ]
-    },{
+    }, {
+        "name": "Settings",
+        "values":[
+            {"type": "file", "src": "oneir/hap-builder/out/phone-default-signed.hap", "dst": "/system/app/com.ohos.settings/Settings.hap", "mode": "0644"}
+        ]
+    }, {
         "name": "ets-runtime",
         "values": [
             {"type": "module_info", "src": "out/oneir/obj/arkcompiler/runtime_core/arkplatform/libarkplatform_module_info.json"},
