@@ -2539,7 +2539,10 @@
         "values": [
             {"type": "module_info", "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/services/uiservice/uiservice_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/services/uiservice/ui_service.cfg_module_info.json"},
-            {"type": "file", "src": "out/oneir/obj/foundation/arkui/ace_engine/adapter/ohos/sa_profile/profiles/7001.json", "dst": "system/profile/ui_service.json", "mode": "0644"}
+            {"type": "module_info", "src": "out/oneir/obj/foundation/arkui/ui_appearance/services/ui_appearance_service_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/arkui/ui_appearance/etc/para/ui_appearance.para_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/arkui/ui_appearance/etc/para/ui_appearance.para.dac_module_info.json"},
+            {"type": "file", "src": "oneir/profile/ui_service.json", "dst": "system/profile/ui_service.json", "mode": "0644"}
         ]
     }, {
         "name": "imf",
