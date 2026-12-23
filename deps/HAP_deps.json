@@ -575,18 +575,9 @@
             "type": "module_info",
             "src": "out/oneir/obj/foundation/window/window_manager/resources/abc/pip/interface/file_web_pip_content_abc_module_info.json"
         },
-        {
-            "type": "module_info",
-            "src": "out/oneir/obj/foundation/window/window_manager/resources/config/display_manager_config_module_info.json"
-        },
-        {
-            "type": "module_info",
-            "src": "out/oneir/obj/foundation/window/window_manager/resources/config/window_manager_config_module_info.json"
-        },
-        {
-            "type": "module_info",
-            "src": "out/oneir/obj/foundation/window/window_manager/window_scene/session_manager_service/session_manager_service_module_info.json"
-        },
+        {"type": "file", "src": "oneir/rootfs/system/etc/window/resources/display_manager_config.xml", "dst": "system/etc/window/resources/display_manager_config.xml", "mode": "0644"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/resources/config/window_manager_config_module_info.json"},
+        {"type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/window_scene/session_manager_service/session_manager_service_module_info.json"},
         {
             "type": "module_info",
             "src": "out/oneir/obj/foundation/window/window_manager/window_scene/intention_event/libintention_event_module_info.json"
