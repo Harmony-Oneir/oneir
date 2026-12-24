@@ -134,6 +134,7 @@
             caps = ["NET_ADMIN", "NET_RAW"];
             uid = "bluetooth";
             gid = ["bluetooth"];
+            initconfig = ["\"secon\" : \"u:r:blue_host:s0\""];
             bluetooth_device :: device {
                 device0 :: deviceNode {
                     policy = 2;
