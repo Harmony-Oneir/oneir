@@ -2523,7 +2523,8 @@
             { "type": "module_info", "src": "out/oneir/obj/drivers/interface/user_auth/v4_1/libuser_auth_stub_4.1_module_info.json" },
             { "type": "module_info", "src": "out/oneir/obj/drivers/interface/pin_auth/v3_0/libpin_auth_proxy_3.0_module_info.json" },
             { "type": "module_info", "src": "out/oneir/obj/drivers/interface/pin_auth/v3_0/libpin_auth_stub_3.0_module_info.json" },
-            {"type": "file", "src": "oneir/profile/useriam.json", "dst": "system/profile/useriam.json", "mode": "0644"}
+            {"type": "file", "src": "oneir/profile/useriam.json", "dst": "system/profile/useriam.json", "mode": "0644"},
+            {"type": "file", "src": "oneir/rootfs/vendor/etc/init/oneir_useriam_dirs.cfg", "dst": "vendor/etc/init/oneir_useriam_dirs.cfg", "mode": "0644"}
         ]
     }, {
         "name": "ui_service",
