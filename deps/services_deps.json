@@ -204,7 +204,19 @@
             {"type": "module_info", "src": "out/oneir/obj/base/sensors/sensor/utils/common/libsensor_utils_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/sensors/miscdevice/frameworks/native/vibrator/vibrator_interface_native_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/sensors/miscdevice/frameworks/native/vibrator/libvibrator_native_module_info.json"},
-            {"type": "module_info", "src": "out/oneir/obj/base/sensors/miscdevice/utils/common/libmiscdevice_utils_module_info.json"}
+            {"type": "module_info", "src": "out/oneir/obj/base/sensors/miscdevice/utils/common/libmiscdevice_utils_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/battery_manager/services/batteryservice_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/battery_manager/services/battery_notification_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/battery_manager/services/native/profile/battery_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/battery_manager/services/native/profile/battery_vibrator_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/powermgr/battery_manager/utils/hookmgr/battery_hookmgr_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/peripheral/battery/interfaces/hdi_service/libbattery_driver_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/peripheral/battery/interfaces/hdi_service/libbattery_interface_service_2.0_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/peripheral/battery/interfaces/hdi_service/profile/battery_config_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/battery/v2_0/libbattery_proxy_2.0_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/drivers/interface/battery/v2_0/libbattery_stub_2.0_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/sensors/miscdevice/frameworks/native/light/light_interface_native_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/sensors/miscdevice/frameworks/native/light/liblight_native_module_info.json"}
         ]
     },{
         "name": "displaymgr",
