@@ -190,10 +190,8 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/window_animation/window_animation_utils_module_info.json"},
             {"type": "file", "src": "oneir/profile/foundation.json", "dst": "system/profile/foundation.json", "mode": "0644"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/services/dataobsmgr/dataobsms_module_info.json"},
-            {
-                "type": "module_info",
-                "src": "out/oneir/obj/foundation/ability/ability_runtime/services/appmgr/libappms_module_info.json"
-            }
+            {"type": "module_info", "src": "out/oneir/obj/foundation/ability/ability_runtime/services/appmgr/libappms_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/distributeddatamgr/data_share/interfaces/inner_api/datashare_permission_module_info.json"}
         ]
     },{
         "name": "installs",
