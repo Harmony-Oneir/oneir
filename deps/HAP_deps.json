@@ -1866,7 +1866,8 @@
     },{
         "name": "SceneBoard",
         "values":[
-            {"type": "file", "src": "oneir/hap-builder/out/pc_sceneboard-default-signed.hap", "dst": "/system/app/SceneBoard/SceneBoard.hap", "mode": "0644"}
+            {"type": "file", "src": "oneir/hap-builder/out/pc_sceneboard-default-signed.hap", "dst": "/system/app/SceneBoard/SceneBoard.hap", "mode": "0644"},
+            {"type": "file", "src": "oneir/hap-builder/out/default_notificationmanagement-default-signed.hap", "dst": "/system/app/SceneBoard/SceneBoard_NotificationManagement.hap", "mode": "0644"}
         ]
     },{
         "name": "SettingsData",
