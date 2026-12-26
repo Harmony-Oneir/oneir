@@ -370,6 +370,7 @@
             {"type": "module_info", "src": "out/oneir/obj/base/customization/enterprise_device_management/interfaces/kits/security_manager/securitymanager_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/foundation/resourceschedule/background_task_mgr/interfaces/kits/backgroundtaskmanager_napi_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/security/certificate_manager/interfaces/kits/napi/certmanager_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/certificate_manager/interfaces/kits/napi/certmanagerdialog_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/usb/usb_manager/interfaces/kits/js/napi/usbmanager_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/customization/enterprise_device_management/interfaces/kits/bluetooth_manager/bluetoothmanager_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/customization/enterprise_device_management/interfaces/kits/datetime_manager/datetimemanager_module_info.json"},
