@@ -570,10 +570,7 @@
             "type": "module_info",
             "src": "out/oneir/obj/foundation/window/window_manager/resources/abc/pip/interface/file_pip_content_abc_module_info.json"
         },
-        {
-            "type": "module_info",
-            "src": "out/oneir/obj/foundation/window/window_manager/resources/abc/pip/interface/file_web_pip_content_abc_module_info.json"
-        },
+        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/resources/abc/pip/interface/file_web_pip_content_abc_module_info.json"},
         {"type": "file", "src": "oneir/rootfs/system/etc/window/resources/display_manager_config.xml", "dst": "system/etc/window/resources/display_manager_config.xml", "mode": "0644"},
         {"type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/resources/config/window_manager_config_module_info.json"},
         {"type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/window_scene/session_manager_service/session_manager_service_module_info.json"},
@@ -758,13 +755,15 @@
         },
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/picture_in_picture_napi/inner/pip_napi_module_info.json" },
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/embeddable_window_stage/embeddablewindowstage_kit_module_info.json"},
-        {"type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/window_extension_context/windowextensioncontext_napi_module_info.json"},
+        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/window_extension_context/windowextensioncontext_napi_module_info.json"},
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/extension/uiextension_napi_module_info.json" },
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/screenshot/screenshot_module_info.json" },
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/extension_window/extensionwindow_napi_module_info.json"},
         { "type": "module_info", "src": "out/oneir/obj/foundation/multimodalinput/input/frameworks/native/input/oh_input_manager_module_info.json"},
         { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/wm/libpip_web_module_info.json"},
-        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/display_runtime/display_napi_module_info.json"}
+        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/display_runtime/display_napi_module_info.json"},
+        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/extension_window/extensionwindow_module_info.json"},
+        { "type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/interfaces/kits/napi/embeddable_window_stage/embeddablewindowstage_module_info.json"}
     ]
     },{
         "name": "window_manager_tests",
@@ -1867,7 +1866,9 @@
         "name": "SceneBoard",
         "values":[
             {"type": "file", "src": "oneir/hap-builder/out/pc_sceneboard-default-signed.hap", "dst": "/system/app/SceneBoard/SceneBoard.hap", "mode": "0644"},
-            {"type": "file", "src": "oneir/hap-builder/out/default_notificationmanagement-default-signed.hap", "dst": "/system/app/SceneBoard/SceneBoard_NotificationManagement.hap", "mode": "0644"}
+            {"type": "file", "src": "oneir/hap-builder/out/default_notificationmanagement-default-signed.hap", "dst": "/system/app/SceneBoard/SceneBoard_NotificationManagement.hap", "mode": "0644"},
+            {"type": "file", "src": "oneir/hap-builder/out/themecomponent-default-signed.hap", "dst": "/system/app/SceneBoard/SceneBoard_ThemeComponent.hap", "mode": "0644"},
+            {"type": "file", "src": "oneir/hap-builder/out/themeservice_core-default-signed.hap", "dst": "/system/app/SceneBoard/SceneBoard_ThemeServiceCore.hap", "mode": "0644"}
         ]
     },{
         "name": "SettingsData",
