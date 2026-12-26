@@ -344,5 +344,12 @@
         {"type": "module_info", "src": "out/oneir/obj/foundation/filemanagement/disk_manager/etc/disk_manager_disk_config_module_info.json"},
         {"type": "file", "src": "out/oneir/obj/foundation/filemanagement/disk_manager/sa_profile/profiles/8640.json", "dst": "system/profile/disk_manager.json", "mode": "0644"}
         ]
+    },{
+        "name": "cert_manager",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/base/security/certificate_manager/services/cert_manager_standard/cert_manager_service_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/security/certificate_manager/services/cert_manager_standard/cert_manager_service.rc_module_info.json"},
+            {"type": "file", "src": "out/oneir/obj/base/security/certificate_manager/services/cert_manager_standard/cert_manager_service/main/os_dependency/sa/sa_profile/profiles/cert_manager_service.json", "dst": "system/profile/cert_manager_service.json", "mode": "0644"}
+        ]
     }
 ]
