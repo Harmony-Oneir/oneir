@@ -1873,12 +1873,18 @@
     },{
         "name": "SettingsData",
         "values":[
-            {"type": "file", "src": "oneir/hap-builder/out/entry-default-signed.hap", "dst": "/system/app/com.ohos.settingsdata/SettingsData.hap", "mode": "0644"}
+            {"type": "file", "src": "oneir/hap-builder/out/settingsdata-entry-default-signed.hap", "dst": "/system/app/com.ohos.settingsdata/SettingsData.hap", "mode": "0644"}
         ]
     }, {
         "name": "Settings",
         "values":[
             {"type": "file", "src": "oneir/hap-builder/out/phone-default-signed.hap", "dst": "/system/app/com.ohos.settings/Settings.hap", "mode": "0644"}
+        ]
+    }, {
+        "name": "CertManager",
+        "values":[
+            {"type": "file", "src": "oneir/hap-builder/out/certmanager-entry-default-signed.hap", "dst": "/system/app/com.ohos.certmanager/CertManager_Entry.hap", "mode": "0644"},
+            {"type": "file", "src": "oneir/hap-builder/out/certmanager-CertManager-default-signed.hap", "dst": "/system/app/com.ohos.certmanager/CertManager.hap", "mode": "0644"}
         ]
     }, {
         "name": "ets-runtime",
