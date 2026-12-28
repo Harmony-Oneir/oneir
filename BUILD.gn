@@ -2042,7 +2042,11 @@ group("cert_manager_ca") {
 }
 
 group("mesa_zink") {
-  deps = [ "//third_party/mesa3d:zink_opengl" ]
+  deps = [ 
+    "//third_party/mesa3d:zink_opengl",
+    "//foundation/graphic/graphic_2d/frameworks/opengl_wrapper:EGL",
+    "//foundation/graphic/graphic_2d/frameworks/opengl_wrapper:GLESv3",
+   ]
 }
 
 
@@ -2089,6 +2093,7 @@ group("graphics") {
      "//foundation/graphic/graphic_2d/frameworks/vulkan_layers:vulkan_swapchain_layer",
      "//foundation/graphic/graphic_2d/frameworks/vulkan_layers:vulkan_swapchain_layer_json",
      ":oneir_graphics",
+     ":mesa_zink",
   ]
 }
 
