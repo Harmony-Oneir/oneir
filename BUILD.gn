@@ -238,6 +238,7 @@ group("rootfs_init") {
     "//third_party/musl:ld-musl-namespace-x86_64.ini",
     "//third_party/mksh:sh",
     "//third_party/toybox:toybox",
+    "//base/startup/init/services/modules/udid:udidmodule",
   ]
 }
 
@@ -541,6 +542,9 @@ group("ability_manager") {
     "//foundation/ability/ability_runtime/services/abilitymgr:mission_list",
     "//foundation/ability/ability_runtime/services/abilitymgr:ams_service_config",
     "//foundation/ability/ability_runtime/services/appmgr:libappms",
+    "//foundation/ability/ability_runtime/services/dataobsmgr:dataobsms",   # DataObsMgr SA 182: datashare change notifications 
+
+
   ]
 }
 
@@ -602,6 +606,8 @@ group("window_manager") {
     "//foundation/window/window_manager/window_scene/interfaces/kits/napi:window_scene_napi_packages",
     "//foundation/window/window_manager/resources:window_resources",
     "//foundation/window/window_manager/etc:wms_etc",
+    "//foundation/window/window_manager/interfaces/kits/napi/extension_window:extensionwindow",                  # @ohos.application.extensionWindow loader (UIExtension.getUIExtensionHostWindowProxy)
+    "//foundation/window/window_manager/interfaces/kits/napi/embeddable_window_stage:embeddablewindowstage",     # @ohos.application.embeddableWindowStage loader
   ]
 }
 
@@ -675,6 +681,9 @@ group("ability_napi") {
     "//foundation/ability/form_fwk/frameworks/js/napi:formbindingdata_napi",
     "//foundation/ability/form_fwk/frameworks/js/napi:formprovider_napi",
     "//foundation/ability/ability_runtime/frameworks/js/napi/wantagent:wantagent",
+    "$_n/callee:callee_napi",
+    "$_n/app/app_manager:appmanager_napi",
+    "//base/notification/common_event_service/interfaces/kits/napi/static_subscriber_extension:staticsubscriberextensionability_napi",
   ]
 }
 
@@ -688,6 +697,7 @@ group("bundle_napi") {
     "$_b/bundle_monitor:bundlemonitor",
     "$_b/bundle_resource:bundleresourcemanager",
     "$_b/bundlemgr:bundle",
+    "$_b/default_app:defaultappmanager",
   ]
 }
 
@@ -807,6 +817,7 @@ group("shell_napi") {
     "//foundation/ability/form_fwk/frameworks/js/napi:formhost",
     "//foundation/ability/form_fwk/frameworks/js/napi:forminfo",
     "//foundation/ability/form_fwk/frameworks/js/napi:formextensionability", 
+    "//base/time/time_service/framework/js/napi/system_time:systemtime",
   ]
 }
 
@@ -826,7 +837,8 @@ group("files_debug_napi") {
     "//foundation/filemanagement/disk_manager/interfaces/kits/js:volumemanager",
     "//foundation/filemanagement/storage_service/interfaces/kits/js/storage_manager:keymanager",
     "//foundation/filemanagement/user_file_service/frameworks/js/napi/file_extension_info_module:fileextensioninfo",
-
+    "//foundation/filemanagement/storage_service/interfaces/kits/js/storage_manager:storagestatistics",
+    "//foundation/filemanagement/user_file_service/interfaces/kits/picker:picker",
   ]
 }
 group("power_napi") {
@@ -886,7 +898,14 @@ group("net_napi") {
     "//base/telephony/cellular_data/frameworks/js:data",
     "//base/telephony/core_service/frameworks/js/network_search:radio",
     "//base/telephony/core_service/frameworks/js/sim:sim",
-
+    "$_c/netmanager_ext/frameworks/js/napi/ethernet:ethernet",
+    "$_c/netmanager_ext/frameworks/js/napi/vpn:vpn",
+    "$_c/netmanager_base/frameworks/js/napi/netpolicy:policy",
+    "$_c/bluetooth/frameworks/js/napi:bluetooth",
+    "$_c/bluetooth/frameworks/js/napi:bluetoothmanager",
+    "$_b/map:map",
+    "$_b/pbap:pbap",
+    "$_c/nfc/frameworks/js/napi/cardEmulation:cardemulation",
   ]
 }
 
@@ -921,7 +940,12 @@ group("misc_napi") {
     "//foundation/resourceschedule/work_scheduler/interfaces/kits/js/napi/work_scheduler_extension_context:workschedulerextensioncontext_napi",
     "//base/customization/enterprise_device_management/interfaces/kits/location_manager:locationmanager",
     "//base/customization/enterprise_device_management/interfaces/kits/security_manager:securitymanager",
-
+    "//foundation/resourceschedule/background_task_mgr/interfaces/kits:backgroundtaskmanager_napi",
+    "//base/security/certificate_manager/interfaces/kits/napi:certmanager",
+    "//base/usb/usb_manager/interfaces/kits/js/napi:usbmanager",
+    "//base/customization/enterprise_device_management/interfaces/kits/bluetooth_manager:bluetoothmanager",
+    "//base/customization/enterprise_device_management/interfaces/kits/datetime_manager:datetimemanager",
+    "//base/customization/enterprise_device_management/interfaces/kits/wifi_manager:wifimanager",
   ]
 }
 
@@ -943,6 +967,9 @@ group("ability_runtime_ext") {
     "$_n/extension_ability:extensionability_napi",
     "$_ds/interfaces/inner_api:datashare_ext_ability_module",
     "$_ds/frameworks/js/napi/datashare_ext_ability_context:datashareextensionabilitycontext_napi",
+    "$_n/callee:callee_napi",
+    "$_a/native/ability/native:ui_extension_module",
+    "$_n/ui_extension_context:uiextensioncontext_napi",
   ]
 }
 
@@ -1695,6 +1722,9 @@ group("ui_service") {
     "//foundation/arkui/ace_engine/adapter/ohos/services/uiservice:uiservice",       # libuiservice.z.so
     "//foundation/arkui/ace_engine/adapter/ohos/sa_profile:ace_sa_profile",          # 7001.json -> /system/profile/ui_service.json
     "//foundation/arkui/ace_engine/adapter/ohos/services/uiservice:ui_service.cfg",  # /system/etc/init/ui_service.cfg
+    "//foundation/arkui/ui_appearance/services:ui_appearance_service",
+    "//foundation/arkui/ui_appearance/etc/para:ui_appearance.para",
+    "//foundation/arkui/ui_appearance/etc/para:ui_appearance.para.dac",
   ]
 }
 
@@ -1850,9 +1880,174 @@ group("disk_manager") {
   ]
 }
 
+# BatteryService (SA 3302, in the powermgr process) + battery driver in power_host
+group("batterymgr") {
+  deps = [
+    "//base/powermgr/battery_manager/services:service",                 # libbatteryservice, battery_notification, battery_config, battery_vibrator_config
+    "//base/powermgr/battery_manager/sa_profile:batterymgr_sa_profile",  # 3302.json (merge by hand into oneir/profile/powermgr.json)
+    "//base/powermgr/battery_manager/utils/hookmgr:battery_hookmgr",
+    "//base/powermgr/battery_manager/interfaces/inner_api:batterysrv_client",
+    "//drivers/peripheral/battery:battery_entry",                        # libbattery_driver + libbattery_interface_service_2.0 + /vendor/etc/battery/battery_config.json
+    "//drivers/interface/battery/v2_0:libbattery_proxy_2.0",
+    "//drivers/interface/battery/v2_0:libbattery_stub_2.0",
+    "//oneir/hdf_config/uhdf:hdf_config",
+    "//base/sensors/miscdevice/frameworks/native/light:light_interface_native",   # liblight_agent, libbatteryservice needs it
+  ]
+}
+
+
+# CertManagerService (SA 3512, процесс cert_manager_service, по требованию) + napi certManager / certManagerDialog
+group("cert_manager") {
+  deps = [
+    "//base/security/certificate_manager/services/cert_manager_standard:cert_manager_service",          # libcert_manager_service.z.so
+    "//base/security/certificate_manager/services/cert_manager_standard:cert_manager_service.rc",       # /system/etc/init/cert_manager_service.cfg
+    "//base/security/certificate_manager/services/cert_manager_standard/cert_manager_service/main/os_dependency/sa/sa_profile:cert_manager_sa_profile",  # 3512 → /system/profile/cert_manager_service.json
+    "//base/security/certificate_manager/interfaces/innerkits/cert_manager_standard/main:cert_manager_sdk",
+    "//base/security/certificate_manager/interfaces/kits/napi:certmanagerdialog",                      # @ohos.security.certManagerDialog
+  ]
+}
+
+
+# Системные доверенные корневые сертификаты (вкладка "系统" в диспетчере сертификатов)
+# + общий cacert.pem для TLS (/system/etc/ssl/certs/cacert.pem)
+group("cert_manager_ca") {
+  deps = [
+    "//base/security/certificate_manager/config:trusted_system_certificate0",
+    "//base/security/certificate_manager/config:trusted_system_certificate1",
+    "//base/security/certificate_manager/config:trusted_system_certificate2",
+    "//base/security/certificate_manager/config:trusted_system_certificate3",
+    "//base/security/certificate_manager/config:trusted_system_certificate4",
+    "//base/security/certificate_manager/config:trusted_system_certificate5",
+    "//base/security/certificate_manager/config:trusted_system_certificate6",
+    "//base/security/certificate_manager/config:trusted_system_certificate7",
+    "//base/security/certificate_manager/config:trusted_system_certificate8",
+    "//base/security/certificate_manager/config:trusted_system_certificate9",
+    "//base/security/certificate_manager/config:trusted_system_certificate10",
+    "//base/security/certificate_manager/config:trusted_system_certificate11",
+    "//base/security/certificate_manager/config:trusted_system_certificate12",
+    "//base/security/certificate_manager/config:trusted_system_certificate13",
+    "//base/security/certificate_manager/config:trusted_system_certificate14",
+    "//base/security/certificate_manager/config:trusted_system_certificate15",
+    "//base/security/certificate_manager/config:trusted_system_certificate16",
+    "//base/security/certificate_manager/config:trusted_system_certificate17",
+    "//base/security/certificate_manager/config:trusted_system_certificate18",
+    "//base/security/certificate_manager/config:trusted_system_certificate19",
+    "//base/security/certificate_manager/config:trusted_system_certificate20",
+    "//base/security/certificate_manager/config:trusted_system_certificate21",
+    "//base/security/certificate_manager/config:trusted_system_certificate22",
+    "//base/security/certificate_manager/config:trusted_system_certificate23",
+    "//base/security/certificate_manager/config:trusted_system_certificate24",
+    "//base/security/certificate_manager/config:trusted_system_certificate25",
+    "//base/security/certificate_manager/config:trusted_system_certificate26",
+    "//base/security/certificate_manager/config:trusted_system_certificate27",
+    "//base/security/certificate_manager/config:trusted_system_certificate28",
+    "//base/security/certificate_manager/config:trusted_system_certificate29",
+    "//base/security/certificate_manager/config:trusted_system_certificate30",
+    "//base/security/certificate_manager/config:trusted_system_certificate31",
+    "//base/security/certificate_manager/config:trusted_system_certificate32",
+    "//base/security/certificate_manager/config:trusted_system_certificate33",
+    "//base/security/certificate_manager/config:trusted_system_certificate34",
+    "//base/security/certificate_manager/config:trusted_system_certificate35",
+    "//base/security/certificate_manager/config:trusted_system_certificate36",
+    "//base/security/certificate_manager/config:trusted_system_certificate37",
+    "//base/security/certificate_manager/config:trusted_system_certificate38",
+    "//base/security/certificate_manager/config:trusted_system_certificate39",
+    "//base/security/certificate_manager/config:trusted_system_certificate40",
+    "//base/security/certificate_manager/config:trusted_system_certificate41",
+    "//base/security/certificate_manager/config:trusted_system_certificate42",
+    "//base/security/certificate_manager/config:trusted_system_certificate43",
+    "//base/security/certificate_manager/config:trusted_system_certificate44",
+    "//base/security/certificate_manager/config:trusted_system_certificate45",
+    "//base/security/certificate_manager/config:trusted_system_certificate46",
+    "//base/security/certificate_manager/config:trusted_system_certificate47",
+    "//base/security/certificate_manager/config:trusted_system_certificate48",
+    "//base/security/certificate_manager/config:trusted_system_certificate49",
+    "//base/security/certificate_manager/config:trusted_system_certificate50",
+    "//base/security/certificate_manager/config:trusted_system_certificate51",
+    "//base/security/certificate_manager/config:trusted_system_certificate52",
+    "//base/security/certificate_manager/config:trusted_system_certificate53",
+    "//base/security/certificate_manager/config:trusted_system_certificate54",
+    "//base/security/certificate_manager/config:trusted_system_certificate55",
+    "//base/security/certificate_manager/config:trusted_system_certificate56",
+    "//base/security/certificate_manager/config:trusted_system_certificate57",
+    "//base/security/certificate_manager/config:trusted_system_certificate58",
+    "//base/security/certificate_manager/config:trusted_system_certificate59",
+    "//base/security/certificate_manager/config:trusted_system_certificate60",
+    "//base/security/certificate_manager/config:trusted_system_certificate61",
+    "//base/security/certificate_manager/config:trusted_system_certificate62",
+    "//base/security/certificate_manager/config:trusted_system_certificate63",
+    "//base/security/certificate_manager/config:trusted_system_certificate64",
+    "//base/security/certificate_manager/config:trusted_system_certificate65",
+    "//base/security/certificate_manager/config:trusted_system_certificate66",
+    "//base/security/certificate_manager/config:trusted_system_certificate67",
+    "//base/security/certificate_manager/config:trusted_system_certificate68",
+    "//base/security/certificate_manager/config:trusted_system_certificate69",
+    "//base/security/certificate_manager/config:trusted_system_certificate70",
+    "//base/security/certificate_manager/config:trusted_system_certificate71",
+    "//base/security/certificate_manager/config:trusted_system_certificate72",
+    "//base/security/certificate_manager/config:trusted_system_certificate73",
+    "//base/security/certificate_manager/config:trusted_system_certificate74",
+    "//base/security/certificate_manager/config:trusted_system_certificate75",
+    "//base/security/certificate_manager/config:trusted_system_certificate76",
+    "//base/security/certificate_manager/config:trusted_system_certificate77",
+    "//base/security/certificate_manager/config:trusted_system_certificate78",
+    "//base/security/certificate_manager/config:trusted_system_certificate79",
+    "//base/security/certificate_manager/config:trusted_system_certificate80",
+    "//base/security/certificate_manager/config:trusted_system_certificate81",
+    "//base/security/certificate_manager/config:trusted_system_certificate82",
+    "//base/security/certificate_manager/config:trusted_system_certificate83",
+    "//base/security/certificate_manager/config:trusted_system_certificate84",
+    "//base/security/certificate_manager/config:trusted_system_certificate85",
+    "//base/security/certificate_manager/config:trusted_system_certificate86",
+    "//base/security/certificate_manager/config:trusted_system_certificate87",
+    "//base/security/certificate_manager/config:trusted_system_certificate88",
+    "//base/security/certificate_manager/config:trusted_system_certificate89",
+    "//base/security/certificate_manager/config:trusted_system_certificate90",
+    "//base/security/certificate_manager/config:trusted_system_certificate91",
+    "//base/security/certificate_manager/config:trusted_system_certificate92",
+    "//base/security/certificate_manager/config:trusted_system_certificate93",
+    "//base/security/certificate_manager/config:trusted_system_certificate94",
+    "//base/security/certificate_manager/config:trusted_system_certificate95",
+    "//base/security/certificate_manager/config:trusted_system_certificate96",
+    "//base/security/certificate_manager/config:trusted_system_certificate97",
+    "//base/security/certificate_manager/config:trusted_system_certificate98",
+    "//base/security/certificate_manager/config:trusted_system_certificate99",
+    "//base/security/certificate_manager/config:trusted_system_certificate100",
+    "//base/security/certificate_manager/config:trusted_system_certificate101",
+    "//base/security/certificate_manager/config:trusted_system_certificate102",
+    "//base/security/certificate_manager/config:trusted_system_certificate103",
+    "//base/security/certificate_manager/config:trusted_system_certificate104",
+    "//base/security/certificate_manager/config:trusted_system_certificate105",
+    "//base/security/certificate_manager/config:trusted_system_certificate106",
+    "//base/security/certificate_manager/config:trusted_system_certificate107",
+    "//base/security/certificate_manager/config:trusted_system_certificate108",
+    "//base/security/certificate_manager/config:trusted_system_certificate109",
+    "//base/security/certificate_manager/config:trusted_system_certificate110",
+    "//base/security/certificate_manager/config:trusted_system_certificate111",
+    "//base/security/certificate_manager/config:trusted_system_certificate112",
+    "//base/security/certificate_manager/config:trusted_system_certificate113",
+    "//base/security/certificate_manager/config:trusted_system_certificate114",
+    "//base/security/certificate_manager/config:trusted_system_certificate115",
+    "//base/security/certificate_manager/config:trusted_system_certificate116",
+    "//base/security/certificate_manager/config:trusted_system_certificate117",
+    "//base/security/certificate_manager/config:trusted_system_certificate118",
+    "//base/security/certificate_manager/config:trusted_system_certificate119",
+    "//base/security/certificate_manager/config:trusted_system_certificate120",
+    "//base/security/certificate_manager/config:trusted_system_certificate121",
+    "//base/security/certificate_manager/config:trusted_system_certificate122",
+    "//base/security/certificate_manager/config:trusted_system_certificate123",
+    "//base/security/certificate_manager/config:trusted_system_certificate124",
+    "//base/security/certificate_manager/config/integrate_cacert:build_integrate_cacert",
+  ]
+}
+
+group("mesa_zink") {
+  deps = [ "//third_party/mesa3d:zink_opengl" ]
+}
+
 
 #######
-
+#######
 
 group("minimal") {
   deps = [
@@ -1910,6 +2105,9 @@ group("services") {
    ":bgtaskmgr",
    ":ressched",
    ":disk_manager",
+   ":batterymgr",
+   ":cert_manager",
+   ":cert_manager_ca",
   ]
 }
 
