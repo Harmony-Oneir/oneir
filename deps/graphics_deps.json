@@ -191,5 +191,11 @@
             {"type": "module_info", "src": "out/oneir/obj/foundation/barrierfree/accessibility/interfaces/innerkits/acfwk/accessibilityconfig_module_info.json"},
             {"type": "module_info", "src": "out/oneir/obj/base/hiviewdfx/hitrace/config/hitrace.cfg_module_info.json"}
         ]
-    }   
+    }, {
+        "name": "mesa_zink",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/third_party/mesa3d/mesa3d_libEGL_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/third_party/mesa3d/mesa3d_libgallium_module_info.json"}
+        ]
+    }
 ]
