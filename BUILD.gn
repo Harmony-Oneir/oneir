@@ -2050,6 +2050,21 @@ group("mesa_zink") {
 }
 
 
+group("arkweb_system") {
+  deps = [
+    "//base/web/webview/ohos_nweb:libnweb",
+    "//base/web/webview/ohos_glue:ohos_nweb_glue_source",
+    "//base/web/webview/ohos_glue:ohos_adapter_glue_source",
+    "//base/web/webview/ohos_adapter:nweb_ohos_adapter",
+    "//base/web/webview/arkweb_utils:libarkweb_utils",
+    "//base/web/webview/interfaces/kits/napi:webview_napi",
+    # NDK-библиотеки, которые нужны адаптеру на устройстве
+    "//foundation/bundlemanager/bundle_framework/interfaces/kits/native/bundle:bundle_ndk",
+    "//base/security/asset/interfaces/kits/c/asset:asset_ndk",
+    "//foundation/graphic/graphic_2d/rosen/modules/2d_graphics/drawing_ndk:native_drawing_ndk",
+  ]
+}
+
 #######
 #######
 
