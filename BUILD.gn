@@ -2065,6 +2065,11 @@ group("arkweb_system") {
   ]
 }
 
+group("arkweb_wpe") {
+  deps = [ "//oneir/arkweb_wpe:arkweb_wpe" ]
+}
+
+
 #######
 #######
 
