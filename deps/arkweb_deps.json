@@ -1,0 +1,15 @@
+[
+    {
+        "name": "arkweb_wpe",
+        "values": [
+            {"type": "module_info", "src": "out/oneir/obj/oneir/arkweb_wpe/arkweb_engine_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/web/webview/ohos_nweb/libnweb_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/web/webview/ohos_glue/ohos_base_glue_source_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/web/webview/arkweb_utils/libarkweb_utils_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/foundation/window/window_manager/wm/libpip_ndk_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/web/webview/ohos_glue/ohos_nweb_glue_source_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/base/web/webview/ohos_nweb/web_configs_module_info.json"},
+            {"type": "module_info", "src": "out/oneir/obj/oneir/arkweb_wpe/arkweb_probe_module_info.json"}
+        ]
+    }
+]
